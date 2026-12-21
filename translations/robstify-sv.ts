@@ -1,8 +1,8 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <!DOCTYPE TS>
 <TS version="2.1" language="sv">
 <context>
-    <name></name>
+    <name />
     <message id="components-ph-search">
         <source>Search</source>
         <extracomment>Placeholder text of SearchField</extracomment>
@@ -32,17 +32,12 @@
         <translation>Tack till</translation>
     </message>
     <message>
-        <source>Copyright (C) 2019</source>
-        <extracomment>I doubt this needs to be translated</extracomment>
-        <translation type="vanished">Copyright (C) 2019</translation>
-    </message>
-    <message>
         <source>Translations</source>
         <translation>Översättningar</translation>
     </message>
     <message>
         <source>Based on Hutspot</source>
-        <translation type="unfinished"></translation>
+        <translation>Baserad på Hutspot</translation>
     </message>
 </context>
 <context>
@@ -88,11 +83,11 @@
     </message>
     <message>
         <source>View Album</source>
-        <translation type="unfinished">Visa album</translation>
+        <translation>Visa album</translation>
     </message>
     <message>
         <source>View Artist</source>
-        <translation type="unfinished">Visa artist</translation>
+        <translation>Visa artist</translation>
     </message>
 </context>
 <context>
@@ -130,7 +125,7 @@
     </message>
     <message>
         <source>Load Artist About Page in Browser</source>
-        <translation type="unfinished"></translation>
+        <translation>Öppna artistens sida i webbläsaren</translation>
     </message>
 </context>
 <context>
@@ -138,6 +133,89 @@
     <message>
         <source>Choose Artist</source>
         <translation>Välj artist</translation>
+    </message>
+</context>
+<context>
+    <name>CarTexts</name>
+    <message>
+        <source>Albums</source>
+        <translation>Album</translation>
+    </message>
+    <message>
+        <source>Playlists</source>
+        <translation>Spelningslistor</translation>
+    </message>
+    <message>
+        <source>Podcasts</source>
+        <translation>Poddar</translation>
+    </message>
+    <message>
+        <source>Audiobooks</source>
+        <translation>Ljudböcker</translation>
+    </message>
+    <message>
+        <source>Recent</source>
+        <translation>Senaste</translation>
+    </message>
+    <message>
+        <source>Open Robstify once on the phone to load the library</source>
+        <translation>Öppna Robstify en gång på telefonen för att läsa in biblioteket</translation>
+    </message>
+    <message>
+        <source>Nothing here</source>
+        <translation>Inget här</translation>
+    </message>
+    <message>
+        <source>No results</source>
+        <translation>Inga resultat</translation>
+    </message>
+    <message>
+        <source>Queue</source>
+        <translation>Kö</translation>
+    </message>
+    <message>
+        <source>Nothing in the queue</source>
+        <translation>Kön är tom</translation>
+    </message>
+    <message>
+        <source>Spotify cannot be reached for now</source>
+        <translation>Spotify kan inte nås just nu</translation>
+    </message>
+    <message>
+        <source>Spotify does not disclose the content of this playlist</source>
+        <translation>Spotify visar inte innehållet i den här spelningslistan</translation>
+    </message>
+    <message>
+        <source>Play the album</source>
+        <translation>Spela albumet</translation>
+    </message>
+    <message>
+        <source>Play the playlist</source>
+        <translation>Spela spelningslistan</translation>
+    </message>
+    <message>
+        <source>Play all</source>
+        <translation>Spela alla</translation>
+    </message>
+    <message>
+        <source>Shuffle: on</source>
+        <translation>Blanda: på</translation>
+    </message>
+    <message>
+        <source>Shuffle: off</source>
+        <translation>Blanda: av</translation>
+    </message>
+    <message>
+        <source>Repeat: off</source>
+        <translation>Upprepa: av</translation>
+    </message>
+    <message>
+        <source>Repeat: all</source>
+        <translation>Upprepa: alla</translation>
+    </message>
+    <message>
+        <source>Repeat: track</source>
+        <translation>Upprepa: spår</translation>
     </message>
 </context>
 <context>
@@ -328,7 +406,7 @@
     </message>
     <message>
         <source>Librespot service stopped. Playing is paused.</source>
-        <translation type="unfinished"></translation>
+        <translation>Librespot-tjänsten har stoppats. Uppspelningen är pausad.</translation>
     </message>
 </context>
 <context>
@@ -344,10 +422,6 @@
 </context>
 <context>
     <name>MyStuff</name>
-    <message>
-        <source>My </source>
-        <translation type="vanished">Mina </translation>
-    </message>
     <message>
         <source>Saved Albums</source>
         <translation>Sparade album</translation>
@@ -378,59 +452,59 @@
     </message>
     <message>
         <source>Reload</source>
-        <translation type="unfinished">Uppdatera</translation>
+        <translation>Uppdatera</translation>
     </message>
     <message>
         <source>My Library</source>
-        <translation type="unfinished"></translation>
+        <translation>Mitt bibliotek</translation>
     </message>
     <message>
         <source>Show</source>
-        <translation type="unfinished"></translation>
+        <translation>Visa</translation>
     </message>
     <message>
         <source>Podcasts</source>
-        <translation type="unfinished"></translation>
+        <translation>Poddar</translation>
     </message>
     <message>
         <source>Audiobooks</source>
-        <translation type="unfinished"></translation>
+        <translation>Ljudböcker</translation>
     </message>
     <message>
         <source>Sort by</source>
-        <translation type="unfinished"></translation>
+        <translation>Sortera efter</translation>
     </message>
     <message>
         <source>Title</source>
-        <translation type="unfinished"></translation>
+        <translation>Titel</translation>
     </message>
     <message>
         <source>Artist</source>
-        <translation type="unfinished"></translation>
+        <translation>Artist</translation>
     </message>
     <message>
         <source>Genre</source>
-        <translation type="unfinished"></translation>
+        <translation>Genre</translation>
     </message>
     <message>
         <source>Date added</source>
-        <translation type="unfinished"></translation>
+        <translation>Datum tillagt</translation>
     </message>
     <message>
         <source>Unknown genre</source>
-        <translation type="unfinished"></translation>
+        <translation>Okänd genre</translation>
     </message>
     <message>
         <source>Loading albums</source>
-        <translation type="unfinished"></translation>
+        <translation>Läser in album</translation>
     </message>
     <message>
         <source>Loading genres</source>
-        <translation type="unfinished"></translation>
+        <translation>Läser in genrer</translation>
     </message>
     <message>
         <source>Cannot load the library</source>
-        <translation type="unfinished"></translation>
+        <translation>Kan inte läsa in biblioteket</translation>
     </message>
 </context>
 <context>
@@ -444,16 +518,8 @@
         <translation>Toppgrejer</translation>
     </message>
     <message>
-        <source>Genre &amp; Mood</source>
-        <translation type="vanished">Genre &amp; Stämning</translation>
-    </message>
-    <message>
         <source>History</source>
         <translation>Historik</translation>
-    </message>
-    <message>
-        <source>Recommended</source>
-        <translation type="vanished">Rekommenderat</translation>
     </message>
     <message>
         <source>Search</source>
@@ -478,10 +544,6 @@
     <message>
         <source>Help</source>
         <translation>Hjälp</translation>
-    </message>
-    <message>
-        <source>New &amp; Featured</source>
-        <translation type="vanished">Nytt &amp; kommande</translation>
     </message>
 </context>
 <context>
@@ -499,16 +561,8 @@
         <translation>Toppgrejer</translation>
     </message>
     <message>
-        <source>Genre &amp; Mood</source>
-        <translation type="vanished">Genre &amp; Stämning</translation>
-    </message>
-    <message>
         <source>History</source>
         <translation>Historik</translation>
-    </message>
-    <message>
-        <source>Recommended</source>
-        <translation type="vanished">Rekommenderat</translation>
     </message>
     <message>
         <source>Search</source>
@@ -534,59 +588,51 @@
         <source>Help</source>
         <translation>Hjälp</translation>
     </message>
-    <message>
-        <source>New &amp; Featured</source>
-        <translation type="vanished">Nytt &amp; kommande</translation>
-    </message>
 </context>
 <context>
     <name>NavigationPullDown</name>
     <message>
         <source>About</source>
-        <translation type="unfinished">Om</translation>
+        <translation>Om</translation>
     </message>
     <message>
         <source>Settings</source>
-        <translation type="unfinished">Inställningar</translation>
+        <translation>Inställningar</translation>
     </message>
     <message>
         <source>Devices</source>
-        <translation type="unfinished">Enheter</translation>
+        <translation>Enheter</translation>
     </message>
     <message>
         <source>History</source>
-        <translation type="unfinished">Historik</translation>
+        <translation>Historik</translation>
     </message>
     <message>
         <source>My Top</source>
-        <translation type="unfinished"></translation>
+        <translation>Min topplista</translation>
     </message>
     <message>
         <source>Search</source>
-        <translation type="unfinished">Sök</translation>
+        <translation>Sök</translation>
     </message>
     <message>
         <source>Featured</source>
-        <translation type="unfinished">Kommande</translation>
+        <translation>Kommande</translation>
     </message>
     <message>
         <source>My Library</source>
-        <translation type="unfinished"></translation>
+        <translation>Mitt bibliotek</translation>
     </message>
     <message>
         <source>Now Playing</source>
-        <translation type="unfinished"></translation>
+        <translation>Spelas nu</translation>
     </message>
 </context>
 <context>
     <name>NewAndFeatured</name>
     <message>
-        <source></source>
-        <translation></translation>
-    </message>
-    <message>
-        <source>New Releases</source>
-        <translation type="vanished">Nya släpp</translation>
+        <source />
+        <translation />
     </message>
     <message>
         <source>Featured</source>
@@ -598,39 +644,35 @@
     </message>
     <message>
         <source>Reload</source>
-        <translation type="unfinished">Uppdatera</translation>
+        <translation>Uppdatera</translation>
     </message>
     <message>
         <source>Pull down to reload</source>
-        <translation type="unfinished"></translation>
+        <translation>Dra nedåt för att uppdatera</translation>
     </message>
     <message>
         <source>New from your artists</source>
-        <translation type="unfinished"></translation>
+        <translation>Nytt från dina artister</translation>
     </message>
     <message>
         <source>New on Spotify</source>
-        <translation type="unfinished"></translation>
+        <translation>Nytt på Spotify</translation>
     </message>
     <message>
         <source>Playlists for you</source>
-        <translation type="unfinished"></translation>
+        <translation>Spelningslistor för dig</translation>
     </message>
     <message>
         <source>Your all-time favourites</source>
-        <translation type="unfinished"></translation>
+        <translation>Dina favoriter genom tiderna</translation>
     </message>
     <message>
         <source>Checking your artists</source>
-        <translation type="unfinished"></translation>
+        <translation>Kontrollerar dina artister</translation>
     </message>
 </context>
 <context>
     <name>PlaybackState</name>
-    <message>
-        <source>Simple Spotify Controller</source>
-        <translation type="vanished">Enkel Spotify-kontroll</translation>
-    </message>
     <message>
         <source>no artist known</source>
         <translation>ingen artist känd</translation>
@@ -731,7 +773,7 @@
     </message>
     <message>
         <source>Spotify no longer shows the tracks of playlists you do not own. Use the play button to listen to it.</source>
-        <translation type="unfinished"></translation>
+        <translation>Spotify visar inte längre spåren i spelningslistor som du inte äger. Använd uppspelningsknappen för att lyssna på den.</translation>
     </message>
 </context>
 <context>
@@ -760,7 +802,7 @@
         <translation>Robstify vill skapa spelningslista:&lt;br&gt;&lt;br&gt;&lt;b&gt;</translation>
     </message>
     <message>
-        <source>which will be used as it&apos;s player queue. Is that Ok?</source>
+        <source>which will be used as it's player queue. Is that Ok?</source>
         <translation>som kommer att användas som spelningskö. Är det OK?</translation>
     </message>
     <message>
@@ -902,10 +944,6 @@
         <translation>Sökning misslyckades</translation>
     </message>
     <message>
-        <source>Search </source>
-        <translation type="vanished">Sök </translation>
-    </message>
-    <message>
         <source>Clear Current Text</source>
         <translation>Ta bort aktuell text</translation>
     </message>
@@ -919,19 +957,19 @@
     </message>
     <message>
         <source>Search in</source>
-        <translation type="unfinished"></translation>
+        <translation>Sök i</translation>
     </message>
     <message>
         <source>Podcasts</source>
-        <translation type="unfinished"></translation>
+        <translation>Poddar</translation>
     </message>
     <message>
         <source>Episodes</source>
-        <translation type="unfinished"></translation>
+        <translation>Avsnitt</translation>
     </message>
     <message>
         <source>Audiobooks</source>
-        <translation type="unfinished"></translation>
+        <translation>Ljudböcker</translation>
     </message>
 </context>
 <context>
@@ -958,11 +996,11 @@
     </message>
     <message>
         <source>Remove from Library</source>
-        <translation type="unfinished"></translation>
+        <translation>Ta bort från biblioteket</translation>
     </message>
     <message>
         <source>Save to Library</source>
-        <translation type="unfinished"></translation>
+        <translation>Spara i biblioteket</translation>
     </message>
 </context>
 <context>
@@ -997,35 +1035,35 @@
     </message>
     <message>
         <source>album not specified</source>
-        <translation type="unfinished"></translation>
+        <translation>album ej angivet</translation>
     </message>
     <message>
         <source>track</source>
-        <translation type="unfinished"></translation>
+        <translation>spår</translation>
     </message>
     <message>
         <source>Podcast</source>
-        <translation type="unfinished"></translation>
+        <translation>Podd</translation>
     </message>
     <message>
         <source>read by</source>
-        <translation type="unfinished"></translation>
+        <translation>uppläst av</translation>
     </message>
     <message>
         <source>episodes</source>
-        <translation type="unfinished"></translation>
+        <translation>avsnitt</translation>
     </message>
     <message>
         <source>chapters</source>
-        <translation type="unfinished"></translation>
+        <translation>kapitel</translation>
     </message>
     <message>
         <source>played</source>
-        <translation type="unfinished"></translation>
+        <translation>uppspelad</translation>
     </message>
     <message>
         <source>in progress</source>
-        <translation type="unfinished"></translation>
+        <translation>påbörjad</translation>
     </message>
 </context>
 <context>
@@ -1159,14 +1197,6 @@
         <translation>Så att du kan se enheterna bli tillgängliga</translation>
     </message>
     <message>
-        <source>Detect network connect/disconnect and act on it.</source>
-        <translation type="vanished">Identifiera nätverksanslutning/-bortkoppling och åtgärda det</translation>
-    </message>
-    <message>
-        <source>Handle Network Connection</source>
-        <translation type="vanished">Hantera närverksanslutning</translation>
-    </message>
-    <message>
         <source>ControlPanel Show Delay</source>
         <translation>Visningsfördröjning för kontrollpanelen</translation>
     </message>
@@ -1176,173 +1206,173 @@
     </message>
     <message>
         <source>Robstify</source>
-        <translation type="unfinished"></translation>
+        <translation>Robstify</translation>
     </message>
     <message>
         <source>Lyrics on the car screen</source>
-        <translation type="unfinished"></translation>
+        <translation>Låttext på bilens skärm</translation>
     </message>
     <message>
         <source>Ask lrclib.net for the lyrics of each track played (it receives the title, the artist and the duration) and show them in the car with Sailplay</source>
-        <translation type="unfinished"></translation>
+        <translation>Hämta låttexten för varje spelat spår från lrclib.net (tjänsten får titel, artist och längd) och visa den i bilen med Sailplay</translation>
     </message>
 </context>
 <context>
     <name>Show</name>
     <message>
         <source>Remove from Library</source>
-        <translation type="unfinished"></translation>
+        <translation>Ta bort från biblioteket</translation>
     </message>
     <message>
         <source>Save to Library</source>
-        <translation type="unfinished"></translation>
+        <translation>Spara i biblioteket</translation>
     </message>
     <message>
         <source>Play the Audiobook</source>
-        <translation type="unfinished"></translation>
+        <translation>Spela ljudboken</translation>
     </message>
     <message>
         <source>Play the Podcast</source>
-        <translation type="unfinished"></translation>
+        <translation>Spela podden</translation>
     </message>
     <message>
         <source>Audiobook</source>
-        <translation type="unfinished"></translation>
+        <translation>Ljudbok</translation>
     </message>
     <message>
         <source>Podcast</source>
-        <translation type="unfinished"></translation>
+        <translation>Podd</translation>
     </message>
     <message>
         <source>chapters</source>
-        <translation type="unfinished"></translation>
+        <translation>kapitel</translation>
     </message>
     <message>
         <source>episodes</source>
-        <translation type="unfinished"></translation>
+        <translation>avsnitt</translation>
     </message>
     <message>
         <source>Play</source>
-        <translation type="unfinished">Spela</translation>
+        <translation>Spela</translation>
     </message>
     <message>
         <source>Chapters</source>
-        <translation type="unfinished"></translation>
+        <translation>Kapitel</translation>
     </message>
     <message>
         <source>Episodes</source>
-        <translation type="unfinished"></translation>
+        <translation>Avsnitt</translation>
     </message>
     <message>
         <source>No chapters found</source>
-        <translation type="unfinished"></translation>
+        <translation>Inga kapitel hittades</translation>
     </message>
     <message>
         <source>No episodes found</source>
-        <translation type="unfinished"></translation>
+        <translation>Inga avsnitt hittades</translation>
     </message>
     <message>
         <source>Cannot load the chapters</source>
-        <translation type="unfinished"></translation>
+        <translation>Kan inte läsa in kapitlen</translation>
     </message>
     <message>
         <source>Cannot load the episodes</source>
-        <translation type="unfinished"></translation>
+        <translation>Kan inte läsa in avsnitten</translation>
     </message>
     <message>
         <source>Play Failed</source>
-        <translation type="unfinished">Uppspelning misslyckades</translation>
+        <translation>Uppspelning misslyckades</translation>
     </message>
     <message>
         <source>Failed</source>
-        <translation type="unfinished"></translation>
+        <translation>Misslyckades</translation>
     </message>
 </context>
 <context>
     <name>SoloistSettings</name>
     <message>
         <source>Player on the phone (Soloist)</source>
-        <translation type="unfinished"></translation>
+        <translation>Spelare på telefonen (Soloist)</translation>
     </message>
     <message>
         <source>Connected to your Spotify account</source>
-        <translation type="unfinished"></translation>
+        <translation>Ansluten till ditt Spotify-konto</translation>
     </message>
     <message>
         <source>Not paired: use Pair again</source>
-        <translation type="unfinished"></translation>
+        <translation>Inte parkopplad: använd ”Parkoppla igen”</translation>
     </message>
     <message>
         <source>Soloist is not running</source>
-        <translation type="unfinished"></translation>
+        <translation>Soloist körs inte</translation>
     </message>
     <message>
         <source>Checking…</source>
-        <translation type="unfinished"></translation>
+        <translation>Kontrollerar…</translation>
     </message>
     <message>
         <source>Pair again</source>
-        <translation type="unfinished"></translation>
+        <translation>Parkoppla igen</translation>
     </message>
     <message>
         <source>Starting…</source>
-        <translation type="unfinished"></translation>
+        <translation>Startar…</translation>
     </message>
     <message>
         <source>Needed after a new key or if the phone no longer appears in Spotify. Then choose the phone in a Spotify app (computer, other phone) on the same Wi-Fi.</source>
-        <translation type="unfinished"></translation>
+        <translation>Behövs efter en ny nyckel eller om telefonen inte längre visas i Spotify. Välj sedan telefonen i en Spotify-app (dator, annan telefon) på samma Wi-Fi.</translation>
     </message>
     <message>
         <source>New Soloist key</source>
-        <translation type="unfinished"></translation>
+        <translation>Ny Soloist-nyckel</translation>
     </message>
     <message>
         <source>New Soloist key (spak_…)</source>
-        <translation type="unfinished"></translation>
+        <translation>Ny Soloist-nyckel (spak_…)</translation>
     </message>
     <message>
         <source>Save the key</source>
-        <translation type="unfinished"></translation>
+        <translation>Spara nyckeln</translation>
     </message>
     <message>
         <source>Saving the key and restarting Soloist…</source>
-        <translation type="unfinished"></translation>
+        <translation>Sparar nyckeln och startar om Soloist…</translation>
     </message>
     <message>
         <source>Choose “%1” in a Spotify app on the same Wi-Fi (3 minutes).</source>
-        <translation type="unfinished"></translation>
+        <translation>Välj ”%1” i en Spotify-app på samma Wi-Fi (3 minuter).</translation>
     </message>
     <message>
         <source>Paired. Soloist is connected.</source>
-        <translation type="unfinished"></translation>
+        <translation>Parkopplad. Soloist är ansluten.</translation>
     </message>
     <message>
         <source>No Spotify app chose the phone in time.</source>
-        <translation type="unfinished"></translation>
+        <translation>Ingen Spotify-app valde telefonen i tid.</translation>
     </message>
     <message>
         <source>Save a Soloist key first.</source>
-        <translation type="unfinished"></translation>
+        <translation>Spara först en Soloist-nyckel.</translation>
     </message>
     <message>
         <source>Soloist could not be started.</source>
-        <translation type="unfinished"></translation>
+        <translation>Soloist kunde inte startas.</translation>
     </message>
     <message>
         <source>Key saved. Soloist is connected.</source>
-        <translation type="unfinished"></translation>
+        <translation>Nyckeln sparad. Soloist är ansluten.</translation>
     </message>
     <message>
         <source>Key saved. Now pair the phone again.</source>
-        <translation type="unfinished"></translation>
+        <translation>Nyckeln sparad. Parkoppla nu telefonen igen.</translation>
     </message>
     <message>
         <source>This is not a Soloist key (it starts with spak_).</source>
-        <translation type="unfinished"></translation>
+        <translation>Det här är ingen Soloist-nyckel (den börjar med spak_).</translation>
     </message>
     <message>
         <source>Key saved, but Soloist did not restart.</source>
-        <translation type="unfinished"></translation>
+        <translation>Nyckeln sparad, men Soloist startade inte om.</translation>
     </message>
 </context>
 <context>
@@ -1367,32 +1397,20 @@
         <translation>Inget hittades</translation>
     </message>
     <message>
-        <source>Top </source>
-        <translation type="vanished">Topp </translation>
-    </message>
-    <message>
-        <source>Tracks</source>
-        <translation type="vanished">Spår</translation>
-    </message>
-    <message>
-        <source>Artists</source>
-        <translation type="vanished">Artister</translation>
-    </message>
-    <message>
         <source>My Top</source>
-        <translation type="unfinished"></translation>
+        <translation>Min topplista</translation>
     </message>
     <message>
         <source>Show</source>
-        <translation type="unfinished"></translation>
+        <translation>Visa</translation>
     </message>
     <message>
         <source>Top Tracks</source>
-        <translation type="unfinished"></translation>
+        <translation>Toppspår</translation>
     </message>
     <message>
         <source>Top Artists</source>
-        <translation type="unfinished"></translation>
+        <translation>Toppartister</translation>
     </message>
 </context>
 <context>
@@ -1417,10 +1435,6 @@
         <translation>Ansluten</translation>
     </message>
     <message>
-        <source>Failed to Refresh Authorization Token</source>
-        <translation type="vanished">Kunde inte uppdatera auktoriserings-token</translation>
-    </message>
-    <message>
         <source>Edit Playlist Details</source>
         <translation>Redigera spelningslistans detaljer</translation>
     </message>
@@ -1433,44 +1447,36 @@
         <translation>Visa en artist</translation>
     </message>
     <message>
-        <source>Lost Network Connection. Quit?</source>
-        <translation type="vanished">Tappade nätverksanslutning. Vill du avsluta?</translation>
-    </message>
-    <message>
         <source>Failed to transfer to</source>
         <translation>Kunde inte överföra till</translation>
     </message>
     <message>
-        <source>There seems to be no network connection. Quit?</source>
-        <translation type="vanished">Det verkar inte finnas någon nätverksanslutning. Vill du avsluta?</translation>
-    </message>
-    <message>
         <source>Spotify error</source>
-        <translation type="unfinished"></translation>
+        <translation>Spotify-fel</translation>
     </message>
     <message>
         <source>Cannot reach Spotify: check the connection</source>
-        <translation type="unfinished"></translation>
+        <translation>Kan inte nå Spotify: kontrollera anslutningen</translation>
     </message>
     <message>
         <source>Spotify asks you to log in again (Settings, Login)</source>
-        <translation type="unfinished"></translation>
+        <translation>Spotify ber dig logga in igen (Inställningar, Inloggning)</translation>
     </message>
     <message>
         <source>Failed</source>
-        <translation type="unfinished"></translation>
+        <translation>Misslyckades</translation>
     </message>
     <message>
         <source>Added to your library</source>
-        <translation type="unfinished"></translation>
+        <translation>Tillagd i ditt bibliotek</translation>
     </message>
     <message>
         <source>Removed from your library</source>
-        <translation type="unfinished"></translation>
+        <translation>Borttagen från ditt bibliotek</translation>
     </message>
     <message>
         <source>Remove from your library?</source>
-        <translation type="unfinished"></translation>
+        <translation>Ta bort från ditt bibliotek?</translation>
     </message>
 </context>
 </TS>

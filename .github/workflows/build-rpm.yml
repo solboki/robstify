@@ -35,8 +35,10 @@ jobs:
           version=$(awk '/^Version:/ {print $2}' rpm/robstify.spec)
           test "v${version}" = "${GITHUB_REF_NAME}"
 
-      - name: Check the car service
-        run: python3 -m py_compile python/sailplay_service.py
+      - name: Check the car service and the translations
+        run: |
+          python3 -m py_compile python/sailplay_service.py
+          python3 tools/translations.py check
 
       - name: Build aarch64
         uses: coderus/github-sfos-build@sfos5
@@ -70,10 +72,13 @@ jobs:
                    /usr/share/robstify/python/sailplay_service.py \
                    /usr/share/robstify/scripts/soloist-pair.sh \
                    /usr/share/robstify/translations/robstify-fr.qm \
+                   /usr/share/robstify/translations/robstify-zh_Hans.qm \
+                   /usr/share/robstify/python/car_texts.json \
                    /usr/share/dbus-1/services/org.solboki.robstify.service \
                    /usr/share/dbus-1/services/org.solboki.Robstify.service; do
             rpm -qpl dist/*.aarch64.rpm | grep -qx "$f" || { echo "missing: $f"; exit 1; }
           done
+          test "$(rpm -qpl dist/*.aarch64.rpm | grep -c 'translations/robstify-.*\.qm$')" = 46
           (cd dist && sha256sum *.rpm > SHA256SUMS)
 
       - uses: actions/upload-artifact@v4

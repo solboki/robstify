@@ -144,7 +144,10 @@ fr: Boris Solodki
 fi: raketti
 it: fravaccaro
 sv: eson57
-zh: dashinfantry"
+zh_Hant: dashinfantry
+
+"
+                + "The other languages, and the recent texts of the languages above, are machine translations. Corrections are welcome."
             }
 
             SectionHeader {

@@ -1,8 +1,8 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <!DOCTYPE TS>
 <TS version="2.1" language="de_DE">
 <context>
-    <name></name>
+    <name />
     <message id="components-ph-search">
         <source>Search</source>
         <extracomment>Placeholder text of SearchField</extracomment>
@@ -32,17 +32,12 @@
         <translation>Dank an</translation>
     </message>
     <message>
-        <source>Copyright (C) 2019</source>
-        <extracomment>I doubt this needs to be translated</extracomment>
-        <translation type="vanished">Copyright (C) 2019</translation>
-    </message>
-    <message>
         <source>Translations</source>
         <translation>Übersetzungen</translation>
     </message>
     <message>
         <source>Based on Hutspot</source>
-        <translation type="unfinished"></translation>
+        <translation>Basiert auf Hutspot</translation>
     </message>
 </context>
 <context>
@@ -88,11 +83,11 @@
     </message>
     <message>
         <source>View Album</source>
-        <translation type="unfinished"></translation>
+        <translation>Zeige Album</translation>
     </message>
     <message>
         <source>View Artist</source>
-        <translation type="unfinished">Zeige Künstler</translation>
+        <translation>Zeige Künstler</translation>
     </message>
 </context>
 <context>
@@ -130,7 +125,7 @@
     </message>
     <message>
         <source>Load Artist About Page in Browser</source>
-        <translation type="unfinished"></translation>
+        <translation>Künstlerseite im Browser öffnen</translation>
     </message>
 </context>
 <context>
@@ -138,6 +133,89 @@
     <message>
         <source>Choose Artist</source>
         <translation>Wähle Künstler</translation>
+    </message>
+</context>
+<context>
+    <name>CarTexts</name>
+    <message>
+        <source>Albums</source>
+        <translation>Alben</translation>
+    </message>
+    <message>
+        <source>Playlists</source>
+        <translation>Wiedergabelisten</translation>
+    </message>
+    <message>
+        <source>Podcasts</source>
+        <translation>Podcasts</translation>
+    </message>
+    <message>
+        <source>Audiobooks</source>
+        <translation>Hörbücher</translation>
+    </message>
+    <message>
+        <source>Recent</source>
+        <translation>Zuletzt gehört</translation>
+    </message>
+    <message>
+        <source>Open Robstify once on the phone to load the library</source>
+        <translation>Robstify einmal auf dem Telefon öffnen, um die Bibliothek zu laden</translation>
+    </message>
+    <message>
+        <source>Nothing here</source>
+        <translation>Nichts vorhanden</translation>
+    </message>
+    <message>
+        <source>No results</source>
+        <translation>Keine Ergebnisse</translation>
+    </message>
+    <message>
+        <source>Queue</source>
+        <translation>Warteschlange</translation>
+    </message>
+    <message>
+        <source>Nothing in the queue</source>
+        <translation>Warteschlange ist leer</translation>
+    </message>
+    <message>
+        <source>Spotify cannot be reached for now</source>
+        <translation>Spotify ist derzeit nicht erreichbar</translation>
+    </message>
+    <message>
+        <source>Spotify does not disclose the content of this playlist</source>
+        <translation>Spotify gibt den Inhalt dieser Wiedergabeliste nicht preis</translation>
+    </message>
+    <message>
+        <source>Play the album</source>
+        <translation>Album abspielen</translation>
+    </message>
+    <message>
+        <source>Play the playlist</source>
+        <translation>Wiedergabeliste abspielen</translation>
+    </message>
+    <message>
+        <source>Play all</source>
+        <translation>Alle abspielen</translation>
+    </message>
+    <message>
+        <source>Shuffle: on</source>
+        <translation>Zufall: an</translation>
+    </message>
+    <message>
+        <source>Shuffle: off</source>
+        <translation>Zufall: aus</translation>
+    </message>
+    <message>
+        <source>Repeat: off</source>
+        <translation>Wiederholen: aus</translation>
+    </message>
+    <message>
+        <source>Repeat: all</source>
+        <translation>Wiederholen: alle</translation>
+    </message>
+    <message>
+        <source>Repeat: track</source>
+        <translation>Wiederholen: Titel</translation>
     </message>
 </context>
 <context>
@@ -328,7 +406,7 @@
     </message>
     <message>
         <source>Librespot service stopped. Playing is paused.</source>
-        <translation type="unfinished"></translation>
+        <translation>Librespot-Dienst gestoppt. Die Wiedergabe ist pausiert.</translation>
     </message>
 </context>
 <context>
@@ -344,10 +422,6 @@
 </context>
 <context>
     <name>MyStuff</name>
-    <message>
-        <source>My </source>
-        <translation type="vanished">Meine </translation>
-    </message>
     <message>
         <source>Saved Albums</source>
         <translation>Gespeicherten Alben</translation>
@@ -378,59 +452,59 @@
     </message>
     <message>
         <source>Reload</source>
-        <translation type="unfinished">Neu laden</translation>
+        <translation>Neu laden</translation>
     </message>
     <message>
         <source>My Library</source>
-        <translation type="unfinished"></translation>
+        <translation>Meine Bibliothek</translation>
     </message>
     <message>
         <source>Show</source>
-        <translation type="unfinished"></translation>
+        <translation>Anzeigen</translation>
     </message>
     <message>
         <source>Podcasts</source>
-        <translation type="unfinished"></translation>
+        <translation>Podcasts</translation>
     </message>
     <message>
         <source>Audiobooks</source>
-        <translation type="unfinished"></translation>
+        <translation>Hörbücher</translation>
     </message>
     <message>
         <source>Sort by</source>
-        <translation type="unfinished"></translation>
+        <translation>Sortieren nach</translation>
     </message>
     <message>
         <source>Title</source>
-        <translation type="unfinished"></translation>
+        <translation>Titel</translation>
     </message>
     <message>
         <source>Artist</source>
-        <translation type="unfinished"></translation>
+        <translation>Künstler</translation>
     </message>
     <message>
         <source>Genre</source>
-        <translation type="unfinished"></translation>
+        <translation>Genre</translation>
     </message>
     <message>
         <source>Date added</source>
-        <translation type="unfinished"></translation>
+        <translation>Hinzugefügt am</translation>
     </message>
     <message>
         <source>Unknown genre</source>
-        <translation type="unfinished"></translation>
+        <translation>Unbekanntes Genre</translation>
     </message>
     <message>
         <source>Loading albums</source>
-        <translation type="unfinished"></translation>
+        <translation>Alben werden geladen</translation>
     </message>
     <message>
         <source>Loading genres</source>
-        <translation type="unfinished"></translation>
+        <translation>Genres werden geladen</translation>
     </message>
     <message>
         <source>Cannot load the library</source>
-        <translation type="unfinished"></translation>
+        <translation>Bibliothek kann nicht geladen werden</translation>
     </message>
 </context>
 <context>
@@ -444,16 +518,8 @@
         <translation>Top Titel</translation>
     </message>
     <message>
-        <source>Genre &amp; Mood</source>
-        <translation type="vanished">Genre &amp; Stimmung</translation>
-    </message>
-    <message>
         <source>History</source>
         <translation>Verlauf</translation>
-    </message>
-    <message>
-        <source>Recommended</source>
-        <translation type="vanished">Empfohlen</translation>
     </message>
     <message>
         <source>Search</source>
@@ -478,10 +544,6 @@
     <message>
         <source>Help</source>
         <translation>Hilfe</translation>
-    </message>
-    <message>
-        <source>New &amp; Featured</source>
-        <translation type="vanished">Neu &amp; Vorgestellt</translation>
     </message>
 </context>
 <context>
@@ -499,16 +561,8 @@
         <translation>Top Titel</translation>
     </message>
     <message>
-        <source>Genre &amp; Mood</source>
-        <translation type="vanished">Genre &amp; Stimmung</translation>
-    </message>
-    <message>
         <source>History</source>
         <translation>Verlauf</translation>
-    </message>
-    <message>
-        <source>Recommended</source>
-        <translation type="vanished">Empfohlen</translation>
     </message>
     <message>
         <source>Search</source>
@@ -534,59 +588,51 @@
         <source>Help</source>
         <translation>Hilfe</translation>
     </message>
-    <message>
-        <source>New &amp; Featured</source>
-        <translation type="vanished">Neu &amp; Vorgestellt</translation>
-    </message>
 </context>
 <context>
     <name>NavigationPullDown</name>
     <message>
         <source>About</source>
-        <translation type="unfinished">Über</translation>
+        <translation>Über</translation>
     </message>
     <message>
         <source>Settings</source>
-        <translation type="unfinished">Einstellungen</translation>
+        <translation>Einstellungen</translation>
     </message>
     <message>
         <source>Devices</source>
-        <translation type="unfinished">Geräte</translation>
+        <translation>Geräte</translation>
     </message>
     <message>
         <source>History</source>
-        <translation type="unfinished">Verlauf</translation>
+        <translation>Verlauf</translation>
     </message>
     <message>
         <source>My Top</source>
-        <translation type="unfinished"></translation>
+        <translation>Meine Top-Liste</translation>
     </message>
     <message>
         <source>Search</source>
-        <translation type="unfinished">Suche</translation>
+        <translation>Suche</translation>
     </message>
     <message>
         <source>Featured</source>
-        <translation type="unfinished">Vorgestellt</translation>
+        <translation>Vorgestellt</translation>
     </message>
     <message>
         <source>My Library</source>
-        <translation type="unfinished"></translation>
+        <translation>Meine Bibliothek</translation>
     </message>
     <message>
         <source>Now Playing</source>
-        <translation type="unfinished"></translation>
+        <translation>Aktuelle Wiedergabe</translation>
     </message>
 </context>
 <context>
     <name>NewAndFeatured</name>
     <message>
-        <source></source>
-        <translation></translation>
-    </message>
-    <message>
-        <source>New Releases</source>
-        <translation type="vanished">Neue Veröffentlichungen</translation>
+        <source />
+        <translation />
     </message>
     <message>
         <source>Featured</source>
@@ -598,46 +644,42 @@
     </message>
     <message>
         <source>Reload</source>
-        <translation type="unfinished">Neu laden</translation>
+        <translation>Neu laden</translation>
     </message>
     <message>
         <source>Pull down to reload</source>
-        <translation type="unfinished"></translation>
+        <translation>Zum Neuladen nach unten ziehen</translation>
     </message>
     <message>
         <source>New from your artists</source>
-        <translation type="unfinished"></translation>
+        <translation>Neues von deinen Künstlern</translation>
     </message>
     <message>
         <source>New on Spotify</source>
-        <translation type="unfinished"></translation>
+        <translation>Neu auf Spotify</translation>
     </message>
     <message>
         <source>Playlists for you</source>
-        <translation type="unfinished"></translation>
+        <translation>Wiedergabelisten für dich</translation>
     </message>
     <message>
         <source>Your all-time favourites</source>
-        <translation type="unfinished"></translation>
+        <translation>Deine Dauerfavoriten</translation>
     </message>
     <message>
         <source>Checking your artists</source>
-        <translation type="unfinished"></translation>
+        <translation>Deine Künstler werden geprüft</translation>
     </message>
 </context>
 <context>
     <name>NewRelease</name>
     <message>
-        <source></source>
-        <translation></translation>
+        <source />
+        <translation />
     </message>
 </context>
 <context>
     <name>PlaybackState</name>
-    <message>
-        <source>Simple Spotify Controller</source>
-        <translation type="vanished">Einfache Spotifysteuerung</translation>
-    </message>
     <message>
         <source>no artist known</source>
         <translation>Kein Künstler bekannt</translation>
@@ -738,7 +780,7 @@
     </message>
     <message>
         <source>Spotify no longer shows the tracks of playlists you do not own. Use the play button to listen to it.</source>
-        <translation type="unfinished"></translation>
+        <translation>Spotify zeigt die Titel von Wiedergabelisten, die dir nicht gehören, nicht mehr an. Zum Anhören die Wiedergabetaste verwenden.</translation>
     </message>
 </context>
 <context>
@@ -767,7 +809,7 @@
         <translation>Robstify möchte eine Wiedergabeliste erstellen:&lt;br&gt;&lt;br&gt;&lt;b&gt;</translation>
     </message>
     <message>
-        <source>which will be used as it&apos;s player queue. Is that Ok?</source>
+        <source>which will be used as it's player queue. Is that Ok?</source>
         <translation>welche als Abspielwarteschlange verwendet wird. Ist dies okay?</translation>
     </message>
     <message>
@@ -859,7 +901,7 @@
     </message>
     <message>
         <source>Seed Tracks</source>
-        <translation type="unfinished"></translation>
+        <translation>Seed-Titel</translation>
     </message>
     <message>
         <source>Recommended Tracks</source>
@@ -909,10 +951,6 @@
         <translation>Suche fehlgeschlagen</translation>
     </message>
     <message>
-        <source>Search </source>
-        <translation type="vanished">Suchen </translation>
-    </message>
-    <message>
         <source>Clear Current Text</source>
         <translation>Aktuellen Text löschen</translation>
     </message>
@@ -926,19 +964,19 @@
     </message>
     <message>
         <source>Search in</source>
-        <translation type="unfinished"></translation>
+        <translation>Suchen in</translation>
     </message>
     <message>
         <source>Podcasts</source>
-        <translation type="unfinished"></translation>
+        <translation>Podcasts</translation>
     </message>
     <message>
         <source>Episodes</source>
-        <translation type="unfinished"></translation>
+        <translation>Folgen</translation>
     </message>
     <message>
         <source>Audiobooks</source>
-        <translation type="unfinished"></translation>
+        <translation>Hörbücher</translation>
     </message>
 </context>
 <context>
@@ -965,11 +1003,11 @@
     </message>
     <message>
         <source>Remove from Library</source>
-        <translation type="unfinished"></translation>
+        <translation>Aus Bibliothek entfernen</translation>
     </message>
     <message>
         <source>Save to Library</source>
-        <translation type="unfinished"></translation>
+        <translation>In Bibliothek speichern</translation>
     </message>
 </context>
 <context>
@@ -1000,7 +1038,7 @@
     </message>
     <message>
         <source>played at </source>
-        <translation type="unfinished">gespielt an </translation>
+        <translation>gespielt an </translation>
     </message>
     <message>
         <source>album not specified</source>
@@ -1008,31 +1046,31 @@
     </message>
     <message>
         <source>track</source>
-        <translation type="unfinished">Titel</translation>
+        <translation>Titel</translation>
     </message>
     <message>
         <source>Podcast</source>
-        <translation type="unfinished"></translation>
+        <translation>Podcast</translation>
     </message>
     <message>
         <source>read by</source>
-        <translation type="unfinished"></translation>
+        <translation>gelesen von</translation>
     </message>
     <message>
         <source>episodes</source>
-        <translation type="unfinished"></translation>
+        <translation>Folgen</translation>
     </message>
     <message>
         <source>chapters</source>
-        <translation type="unfinished"></translation>
+        <translation>Kapitel</translation>
     </message>
     <message>
         <source>played</source>
-        <translation type="unfinished"></translation>
+        <translation>gehört</translation>
     </message>
     <message>
         <source>in progress</source>
-        <translation type="unfinished"></translation>
+        <translation>angefangen</translation>
     </message>
 </context>
 <context>
@@ -1166,14 +1204,6 @@
         <translation>damit Sie sehen können das die Gertäte verfügbar werden</translation>
     </message>
     <message>
-        <source>Detect network connect/disconnect and act on it.</source>
-        <translation type="vanished">Erkenne Netzwerk-verbindungen/trennung und handle entsprechend.</translation>
-    </message>
-    <message>
-        <source>Handle Network Connection</source>
-        <translation type="vanished">Netzwerkverbindungen handhaben</translation>
-    </message>
-    <message>
         <source>ControlPanel Show Delay</source>
         <translation>Kontrollpanel anzeigen nach Verzögerung</translation>
     </message>
@@ -1183,173 +1213,173 @@
     </message>
     <message>
         <source>Robstify</source>
-        <translation type="unfinished"></translation>
+        <translation>Robstify</translation>
     </message>
     <message>
         <source>Lyrics on the car screen</source>
-        <translation type="unfinished"></translation>
+        <translation>Songtext auf dem Autobildschirm</translation>
     </message>
     <message>
         <source>Ask lrclib.net for the lyrics of each track played (it receives the title, the artist and the duration) and show them in the car with Sailplay</source>
-        <translation type="unfinished"></translation>
+        <translation>Den Songtext jedes gespielten Titels bei lrclib.net abfragen (übermittelt werden Titel, Künstler und Dauer) und mit Sailplay im Auto anzeigen</translation>
     </message>
 </context>
 <context>
     <name>Show</name>
     <message>
         <source>Remove from Library</source>
-        <translation type="unfinished"></translation>
+        <translation>Aus Bibliothek entfernen</translation>
     </message>
     <message>
         <source>Save to Library</source>
-        <translation type="unfinished"></translation>
+        <translation>In Bibliothek speichern</translation>
     </message>
     <message>
         <source>Play the Audiobook</source>
-        <translation type="unfinished"></translation>
+        <translation>Hörbuch abspielen</translation>
     </message>
     <message>
         <source>Play the Podcast</source>
-        <translation type="unfinished"></translation>
+        <translation>Podcast abspielen</translation>
     </message>
     <message>
         <source>Audiobook</source>
-        <translation type="unfinished"></translation>
+        <translation>Hörbuch</translation>
     </message>
     <message>
         <source>Podcast</source>
-        <translation type="unfinished"></translation>
+        <translation>Podcast</translation>
     </message>
     <message>
         <source>chapters</source>
-        <translation type="unfinished"></translation>
+        <translation>Kapitel</translation>
     </message>
     <message>
         <source>episodes</source>
-        <translation type="unfinished"></translation>
+        <translation>Folgen</translation>
     </message>
     <message>
         <source>Play</source>
-        <translation type="unfinished"></translation>
+        <translation>Abspielen</translation>
     </message>
     <message>
         <source>Chapters</source>
-        <translation type="unfinished"></translation>
+        <translation>Kapitel</translation>
     </message>
     <message>
         <source>Episodes</source>
-        <translation type="unfinished"></translation>
+        <translation>Folgen</translation>
     </message>
     <message>
         <source>No chapters found</source>
-        <translation type="unfinished"></translation>
+        <translation>Keine Kapitel gefunden</translation>
     </message>
     <message>
         <source>No episodes found</source>
-        <translation type="unfinished"></translation>
+        <translation>Keine Folgen gefunden</translation>
     </message>
     <message>
         <source>Cannot load the chapters</source>
-        <translation type="unfinished"></translation>
+        <translation>Kapitel können nicht geladen werden</translation>
     </message>
     <message>
         <source>Cannot load the episodes</source>
-        <translation type="unfinished"></translation>
+        <translation>Folgen können nicht geladen werden</translation>
     </message>
     <message>
         <source>Play Failed</source>
-        <translation type="unfinished">Abspielen fehlgeschlagen</translation>
+        <translation>Abspielen fehlgeschlagen</translation>
     </message>
     <message>
         <source>Failed</source>
-        <translation type="unfinished"></translation>
+        <translation>Fehlgeschlagen</translation>
     </message>
 </context>
 <context>
     <name>SoloistSettings</name>
     <message>
         <source>Player on the phone (Soloist)</source>
-        <translation type="unfinished"></translation>
+        <translation>Player auf dem Telefon (Soloist)</translation>
     </message>
     <message>
         <source>Connected to your Spotify account</source>
-        <translation type="unfinished"></translation>
+        <translation>Mit deinem Spotify-Konto verbunden</translation>
     </message>
     <message>
         <source>Not paired: use Pair again</source>
-        <translation type="unfinished"></translation>
+        <translation>Nicht gekoppelt: „Erneut koppeln“ verwenden</translation>
     </message>
     <message>
         <source>Soloist is not running</source>
-        <translation type="unfinished"></translation>
+        <translation>Soloist läuft nicht</translation>
     </message>
     <message>
         <source>Checking…</source>
-        <translation type="unfinished"></translation>
+        <translation>Wird geprüft…</translation>
     </message>
     <message>
         <source>Pair again</source>
-        <translation type="unfinished"></translation>
+        <translation>Erneut koppeln</translation>
     </message>
     <message>
         <source>Starting…</source>
-        <translation type="unfinished"></translation>
+        <translation>Wird gestartet…</translation>
     </message>
     <message>
         <source>Needed after a new key or if the phone no longer appears in Spotify. Then choose the phone in a Spotify app (computer, other phone) on the same Wi-Fi.</source>
-        <translation type="unfinished"></translation>
+        <translation>Nötig nach einem neuen Schlüssel oder wenn das Telefon nicht mehr in Spotify erscheint. Danach das Telefon in einer Spotify-App (Computer, anderes Telefon) im selben Wi-Fi auswählen.</translation>
     </message>
     <message>
         <source>New Soloist key</source>
-        <translation type="unfinished"></translation>
+        <translation>Neuer Soloist-Schlüssel</translation>
     </message>
     <message>
         <source>New Soloist key (spak_…)</source>
-        <translation type="unfinished"></translation>
+        <translation>Neuer Soloist-Schlüssel (spak_…)</translation>
     </message>
     <message>
         <source>Save the key</source>
-        <translation type="unfinished"></translation>
+        <translation>Schlüssel speichern</translation>
     </message>
     <message>
         <source>Saving the key and restarting Soloist…</source>
-        <translation type="unfinished"></translation>
+        <translation>Schlüssel wird gespeichert und Soloist neu gestartet…</translation>
     </message>
     <message>
         <source>Choose “%1” in a Spotify app on the same Wi-Fi (3 minutes).</source>
-        <translation type="unfinished"></translation>
+        <translation>„%1“ in einer Spotify-App im selben Wi-Fi auswählen (3 Minuten).</translation>
     </message>
     <message>
         <source>Paired. Soloist is connected.</source>
-        <translation type="unfinished"></translation>
+        <translation>Gekoppelt. Soloist ist verbunden.</translation>
     </message>
     <message>
         <source>No Spotify app chose the phone in time.</source>
-        <translation type="unfinished"></translation>
+        <translation>Keine Spotify-App hat das Telefon rechtzeitig ausgewählt.</translation>
     </message>
     <message>
         <source>Save a Soloist key first.</source>
-        <translation type="unfinished"></translation>
+        <translation>Zuerst einen Soloist-Schlüssel speichern.</translation>
     </message>
     <message>
         <source>Soloist could not be started.</source>
-        <translation type="unfinished"></translation>
+        <translation>Soloist konnte nicht gestartet werden.</translation>
     </message>
     <message>
         <source>Key saved. Soloist is connected.</source>
-        <translation type="unfinished"></translation>
+        <translation>Schlüssel gespeichert. Soloist ist verbunden.</translation>
     </message>
     <message>
         <source>Key saved. Now pair the phone again.</source>
-        <translation type="unfinished"></translation>
+        <translation>Schlüssel gespeichert. Jetzt das Telefon erneut koppeln.</translation>
     </message>
     <message>
         <source>This is not a Soloist key (it starts with spak_).</source>
-        <translation type="unfinished"></translation>
+        <translation>Das ist kein Soloist-Schlüssel (er beginnt mit spak_).</translation>
     </message>
     <message>
         <source>Key saved, but Soloist did not restart.</source>
-        <translation type="unfinished"></translation>
+        <translation>Schlüssel gespeichert, aber Soloist wurde nicht neu gestartet.</translation>
     </message>
 </context>
 <context>
@@ -1374,32 +1404,20 @@
         <translation>Nichts gefunden</translation>
     </message>
     <message>
-        <source>Top </source>
-        <translation type="vanished">Top </translation>
-    </message>
-    <message>
-        <source>Tracks</source>
-        <translation type="vanished">Titel</translation>
-    </message>
-    <message>
-        <source>Artists</source>
-        <translation type="vanished">Künstler</translation>
-    </message>
-    <message>
         <source>My Top</source>
-        <translation type="unfinished"></translation>
+        <translation>Meine Top-Liste</translation>
     </message>
     <message>
         <source>Show</source>
-        <translation type="unfinished"></translation>
+        <translation>Anzeigen</translation>
     </message>
     <message>
         <source>Top Tracks</source>
-        <translation type="unfinished"></translation>
+        <translation>Top-Titel</translation>
     </message>
     <message>
         <source>Top Artists</source>
-        <translation type="unfinished"></translation>
+        <translation>Top-Künstler</translation>
     </message>
 </context>
 <context>
@@ -1424,10 +1442,6 @@
         <translation>verbunden</translation>
     </message>
     <message>
-        <source>Failed to Refresh Authorization Token</source>
-        <translation type="vanished">Konnte Autorisierungs-Token nicht erneuern</translation>
-    </message>
-    <message>
         <source>Edit Playlist Details</source>
         <translation>Bearbeite Wiedergabelistendetails</translation>
     </message>
@@ -1440,44 +1454,36 @@
         <translation>Einen Künstler anzeigen</translation>
     </message>
     <message>
-        <source>Lost Network Connection. Quit?</source>
-        <translation type="vanished">Netzwerkverbindung verloren. Beenden?</translation>
-    </message>
-    <message>
         <source>Failed to transfer to</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>There seems to be no network connection. Quit?</source>
-        <translation type="vanished">Es scheint keine Netzwerkverbindung zu bestehen. Beenden?</translation>
+        <translation>Übertragung fehlgeschlagen an</translation>
     </message>
     <message>
         <source>Spotify error</source>
-        <translation type="unfinished"></translation>
+        <translation>Spotify-Fehler</translation>
     </message>
     <message>
         <source>Cannot reach Spotify: check the connection</source>
-        <translation type="unfinished"></translation>
+        <translation>Spotify nicht erreichbar: Verbindung prüfen</translation>
     </message>
     <message>
         <source>Spotify asks you to log in again (Settings, Login)</source>
-        <translation type="unfinished"></translation>
+        <translation>Spotify verlangt eine erneute Anmeldung (Einstellungen, Anmelden)</translation>
     </message>
     <message>
         <source>Failed</source>
-        <translation type="unfinished"></translation>
+        <translation>Fehlgeschlagen</translation>
     </message>
     <message>
         <source>Added to your library</source>
-        <translation type="unfinished"></translation>
+        <translation>Zu deiner Bibliothek hinzugefügt</translation>
     </message>
     <message>
         <source>Removed from your library</source>
-        <translation type="unfinished"></translation>
+        <translation>Aus deiner Bibliothek entfernt</translation>
     </message>
     <message>
         <source>Remove from your library?</source>
-        <translation type="unfinished"></translation>
+        <translation>Aus deiner Bibliothek entfernen?</translation>
     </message>
 </context>
 </TS>

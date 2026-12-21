@@ -1,8 +1,8 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <!DOCTYPE TS>
 <TS version="2.1" language="zh">
 <context>
-    <name></name>
+    <name />
     <message id="components-ph-search">
         <source>Search</source>
         <extracomment>Placeholder text of SearchField</extracomment>
@@ -32,17 +32,12 @@
         <translation>鳴謝</translation>
     </message>
     <message>
-        <source>Copyright (C) 2019</source>
-        <extracomment>I doubt this needs to be translated</extracomment>
-        <translation type="vanished">版權所有 (C) 2019</translation>
-    </message>
-    <message>
         <source>Translations</source>
         <translation>翻譯</translation>
     </message>
     <message>
         <source>Based on Hutspot</source>
-        <translation type="unfinished"></translation>
+        <translation>基於 Hutspot</translation>
     </message>
 </context>
 <context>
@@ -88,11 +83,11 @@
     </message>
     <message>
         <source>View Album</source>
-        <translation type="unfinished">查看專輯</translation>
+        <translation>查看專輯</translation>
     </message>
     <message>
         <source>View Artist</source>
-        <translation type="unfinished">查看藝術家</translation>
+        <translation>查看藝術家</translation>
     </message>
 </context>
 <context>
@@ -130,7 +125,7 @@
     </message>
     <message>
         <source>Load Artist About Page in Browser</source>
-        <translation type="unfinished"></translation>
+        <translation>在瀏覽器中開啟藝術家介紹頁</translation>
     </message>
 </context>
 <context>
@@ -138,6 +133,89 @@
     <message>
         <source>Choose Artist</source>
         <translation>選擇藝術家</translation>
+    </message>
+</context>
+<context>
+    <name>CarTexts</name>
+    <message>
+        <source>Albums</source>
+        <translation>專輯</translation>
+    </message>
+    <message>
+        <source>Playlists</source>
+        <translation>播放列表</translation>
+    </message>
+    <message>
+        <source>Podcasts</source>
+        <translation>Podcast</translation>
+    </message>
+    <message>
+        <source>Audiobooks</source>
+        <translation>有聲書</translation>
+    </message>
+    <message>
+        <source>Recent</source>
+        <translation>最近</translation>
+    </message>
+    <message>
+        <source>Open Robstify once on the phone to load the library</source>
+        <translation>請先在手機上開啟一次 Robstify 以載入音樂庫</translation>
+    </message>
+    <message>
+        <source>Nothing here</source>
+        <translation>這裡沒有內容</translation>
+    </message>
+    <message>
+        <source>No results</source>
+        <translation>沒有結果</translation>
+    </message>
+    <message>
+        <source>Queue</source>
+        <translation>隊列</translation>
+    </message>
+    <message>
+        <source>Nothing in the queue</source>
+        <translation>隊列是空的</translation>
+    </message>
+    <message>
+        <source>Spotify cannot be reached for now</source>
+        <translation>目前無法連線到 Spotify</translation>
+    </message>
+    <message>
+        <source>Spotify does not disclose the content of this playlist</source>
+        <translation>Spotify 不提供此播放列表的內容</translation>
+    </message>
+    <message>
+        <source>Play the album</source>
+        <translation>播放專輯</translation>
+    </message>
+    <message>
+        <source>Play the playlist</source>
+        <translation>播放此播放列表</translation>
+    </message>
+    <message>
+        <source>Play all</source>
+        <translation>全部播放</translation>
+    </message>
+    <message>
+        <source>Shuffle: on</source>
+        <translation>隨機播放：開</translation>
+    </message>
+    <message>
+        <source>Shuffle: off</source>
+        <translation>隨機播放：關</translation>
+    </message>
+    <message>
+        <source>Repeat: off</source>
+        <translation>重複播放：關</translation>
+    </message>
+    <message>
+        <source>Repeat: all</source>
+        <translation>重複播放：全部</translation>
+    </message>
+    <message>
+        <source>Repeat: track</source>
+        <translation>重複播放：單曲</translation>
     </message>
 </context>
 <context>
@@ -328,7 +406,7 @@
     </message>
     <message>
         <source>Librespot service stopped. Playing is paused.</source>
-        <translation type="unfinished"></translation>
+        <translation>Librespot 服務已停止。播放已暫停。</translation>
     </message>
 </context>
 <context>
@@ -344,10 +422,6 @@
 </context>
 <context>
     <name>MyStuff</name>
-    <message>
-        <source>My </source>
-        <translation type="vanished">我的</translation>
-    </message>
     <message>
         <source>Saved Albums</source>
         <translation>儲存的專輯</translation>
@@ -378,59 +452,59 @@
     </message>
     <message>
         <source>Reload</source>
-        <translation type="unfinished">重新載入</translation>
+        <translation>重新載入</translation>
     </message>
     <message>
         <source>My Library</source>
-        <translation type="unfinished"></translation>
+        <translation>我的音樂庫</translation>
     </message>
     <message>
         <source>Show</source>
-        <translation type="unfinished"></translation>
+        <translation>顯示</translation>
     </message>
     <message>
         <source>Podcasts</source>
-        <translation type="unfinished"></translation>
+        <translation>Podcast</translation>
     </message>
     <message>
         <source>Audiobooks</source>
-        <translation type="unfinished"></translation>
+        <translation>有聲書</translation>
     </message>
     <message>
         <source>Sort by</source>
-        <translation type="unfinished"></translation>
+        <translation>排序方式</translation>
     </message>
     <message>
         <source>Title</source>
-        <translation type="unfinished"></translation>
+        <translation>標題</translation>
     </message>
     <message>
         <source>Artist</source>
-        <translation type="unfinished"></translation>
+        <translation>藝術家</translation>
     </message>
     <message>
         <source>Genre</source>
-        <translation type="unfinished"></translation>
+        <translation>體裁</translation>
     </message>
     <message>
         <source>Date added</source>
-        <translation type="unfinished"></translation>
+        <translation>加入日期</translation>
     </message>
     <message>
         <source>Unknown genre</source>
-        <translation type="unfinished"></translation>
+        <translation>未知體裁</translation>
     </message>
     <message>
         <source>Loading albums</source>
-        <translation type="unfinished"></translation>
+        <translation>正在載入專輯</translation>
     </message>
     <message>
         <source>Loading genres</source>
-        <translation type="unfinished"></translation>
+        <translation>正在載入體裁</translation>
     </message>
     <message>
         <source>Cannot load the library</source>
-        <translation type="unfinished"></translation>
+        <translation>無法載入音樂庫</translation>
     </message>
 </context>
 <context>
@@ -444,16 +518,8 @@
         <translation>熱曲</translation>
     </message>
     <message>
-        <source>Genre &amp; Mood</source>
-        <translation type="vanished">體裁及氛圍</translation>
-    </message>
-    <message>
         <source>History</source>
         <translation>歷史</translation>
-    </message>
-    <message>
-        <source>Recommended</source>
-        <translation type="vanished">推薦</translation>
     </message>
     <message>
         <source>Search</source>
@@ -478,10 +544,6 @@
     <message>
         <source>Help</source>
         <translation>幫助</translation>
-    </message>
-    <message>
-        <source>New &amp; Featured</source>
-        <translation type="vanished">新發行及精選</translation>
     </message>
 </context>
 <context>
@@ -499,16 +561,8 @@
         <translation>熱曲</translation>
     </message>
     <message>
-        <source>Genre &amp; Mood</source>
-        <translation type="vanished">體裁及氛圍</translation>
-    </message>
-    <message>
         <source>History</source>
         <translation>歷史</translation>
-    </message>
-    <message>
-        <source>Recommended</source>
-        <translation type="vanished">推薦</translation>
     </message>
     <message>
         <source>Search</source>
@@ -534,59 +588,51 @@
         <source>Help</source>
         <translation>幫助</translation>
     </message>
-    <message>
-        <source>New &amp; Featured</source>
-        <translation type="vanished">新發行及精選</translation>
-    </message>
 </context>
 <context>
     <name>NavigationPullDown</name>
     <message>
         <source>About</source>
-        <translation type="unfinished">關於</translation>
+        <translation>關於</translation>
     </message>
     <message>
         <source>Settings</source>
-        <translation type="unfinished">設定</translation>
+        <translation>設定</translation>
     </message>
     <message>
         <source>Devices</source>
-        <translation type="unfinished">設備</translation>
+        <translation>設備</translation>
     </message>
     <message>
         <source>History</source>
-        <translation type="unfinished">歷史</translation>
+        <translation>歷史</translation>
     </message>
     <message>
         <source>My Top</source>
-        <translation type="unfinished"></translation>
+        <translation>我的熱門</translation>
     </message>
     <message>
         <source>Search</source>
-        <translation type="unfinished">搜尋</translation>
+        <translation>搜尋</translation>
     </message>
     <message>
         <source>Featured</source>
-        <translation type="unfinished">精選</translation>
+        <translation>精選</translation>
     </message>
     <message>
         <source>My Library</source>
-        <translation type="unfinished"></translation>
+        <translation>我的音樂庫</translation>
     </message>
     <message>
         <source>Now Playing</source>
-        <translation type="unfinished"></translation>
+        <translation>正在播放</translation>
     </message>
 </context>
 <context>
     <name>NewAndFeatured</name>
     <message>
-        <source></source>
-        <translation></translation>
-    </message>
-    <message>
-        <source>New Releases</source>
-        <translation type="vanished">新發行</translation>
+        <source />
+        <translation />
     </message>
     <message>
         <source>Featured</source>
@@ -598,46 +644,42 @@
     </message>
     <message>
         <source>Reload</source>
-        <translation type="unfinished">重新載入</translation>
+        <translation>重新載入</translation>
     </message>
     <message>
         <source>Pull down to reload</source>
-        <translation type="unfinished"></translation>
+        <translation>下拉以重新載入</translation>
     </message>
     <message>
         <source>New from your artists</source>
-        <translation type="unfinished"></translation>
+        <translation>你的藝術家的新作</translation>
     </message>
     <message>
         <source>New on Spotify</source>
-        <translation type="unfinished"></translation>
+        <translation>Spotify 新發行</translation>
     </message>
     <message>
         <source>Playlists for you</source>
-        <translation type="unfinished"></translation>
+        <translation>為你推薦的播放列表</translation>
     </message>
     <message>
         <source>Your all-time favourites</source>
-        <translation type="unfinished"></translation>
+        <translation>你的歷年最愛</translation>
     </message>
     <message>
         <source>Checking your artists</source>
-        <translation type="unfinished"></translation>
+        <translation>正在檢查你的藝術家</translation>
     </message>
 </context>
 <context>
     <name>NewRelease</name>
     <message>
-        <source></source>
-        <translation></translation>
+        <source />
+        <translation />
     </message>
 </context>
 <context>
     <name>PlaybackState</name>
-    <message>
-        <source>Simple Spotify Controller</source>
-        <translation type="vanished">簡易的Spotify 控制器</translation>
-    </message>
     <message>
         <source>no artist known</source>
         <translation>未知藝術家</translation>
@@ -738,7 +780,7 @@
     </message>
     <message>
         <source>Spotify no longer shows the tracks of playlists you do not own. Use the play button to listen to it.</source>
-        <translation type="unfinished"></translation>
+        <translation>Spotify 不再顯示非你所擁有的播放列表中的音樂。請使用播放按鈕來收聽。</translation>
     </message>
 </context>
 <context>
@@ -767,7 +809,7 @@
         <translation>Robstify想創建播放列表:&lt;br&gt;&lt;br&gt;&lt;b&gt;</translation>
     </message>
     <message>
-        <source>which will be used as it&apos;s player queue. Is that Ok?</source>
+        <source>which will be used as it's player queue. Is that Ok?</source>
         <translation>它將被用作播放器隊列。是否確認？</translation>
     </message>
     <message>
@@ -815,7 +857,7 @@
     </message>
     <message>
         <source>Instrumentalness</source>
-        <translation>unfinished</translation>
+        <translation>器樂度</translation>
     </message>
     <message>
         <source>Speechiness</source>
@@ -909,10 +951,6 @@
         <translation>搜尋失敗</translation>
     </message>
     <message>
-        <source>Search </source>
-        <translation type="vanished">搜尋</translation>
-    </message>
-    <message>
         <source>Clear Current Text</source>
         <translation>清空當前文本</translation>
     </message>
@@ -926,19 +964,19 @@
     </message>
     <message>
         <source>Search in</source>
-        <translation type="unfinished"></translation>
+        <translation>搜尋範圍</translation>
     </message>
     <message>
         <source>Podcasts</source>
-        <translation type="unfinished"></translation>
+        <translation>Podcast</translation>
     </message>
     <message>
         <source>Episodes</source>
-        <translation type="unfinished"></translation>
+        <translation>單集</translation>
     </message>
     <message>
         <source>Audiobooks</source>
-        <translation type="unfinished"></translation>
+        <translation>有聲書</translation>
     </message>
 </context>
 <context>
@@ -965,11 +1003,11 @@
     </message>
     <message>
         <source>Remove from Library</source>
-        <translation type="unfinished"></translation>
+        <translation>從音樂庫移除</translation>
     </message>
     <message>
         <source>Save to Library</source>
-        <translation type="unfinished"></translation>
+        <translation>儲存到音樂庫</translation>
     </message>
 </context>
 <context>
@@ -1004,35 +1042,35 @@
     </message>
     <message>
         <source>album not specified</source>
-        <translation type="unfinished"></translation>
+        <translation>未指定專輯</translation>
     </message>
     <message>
         <source>track</source>
-        <translation type="unfinished">音樂</translation>
+        <translation>音樂</translation>
     </message>
     <message>
         <source>Podcast</source>
-        <translation type="unfinished"></translation>
+        <translation>Podcast</translation>
     </message>
     <message>
         <source>read by</source>
-        <translation type="unfinished"></translation>
+        <translation>朗讀者</translation>
     </message>
     <message>
         <source>episodes</source>
-        <translation type="unfinished"></translation>
+        <translation>集</translation>
     </message>
     <message>
         <source>chapters</source>
-        <translation type="unfinished"></translation>
+        <translation>章</translation>
     </message>
     <message>
         <source>played</source>
-        <translation type="unfinished"></translation>
+        <translation>已聽完</translation>
     </message>
     <message>
         <source>in progress</source>
-        <translation type="unfinished"></translation>
+        <translation>收聽中</translation>
     </message>
 </context>
 <context>
@@ -1099,7 +1137,7 @@
     </message>
     <message>
         <source>Have the Playing page as an Attached Page (available on the Right)</source>
-        <translation>將播放頁面作為附加頁面 (右側可用) &quot;</translation>
+        <translation>將播放頁面作為附加頁面 (右側可用) "</translation>
     </message>
     <message>
         <source>Maximum size of Search History</source>
@@ -1166,14 +1204,6 @@
         <translation>所以你可以看見可用的設備</translation>
     </message>
     <message>
-        <source>Detect network connect/disconnect and act on it.</source>
-        <translation type="vanished">檢測網路連接或斷開連接以對其執行操作</translation>
-    </message>
-    <message>
-        <source>Handle Network Connection</source>
-        <translation type="vanished">管理網路連接</translation>
-    </message>
-    <message>
         <source>ControlPanel Show Delay</source>
         <translation>控制底欄顯示延遲</translation>
     </message>
@@ -1183,173 +1213,173 @@
     </message>
     <message>
         <source>Robstify</source>
-        <translation type="unfinished"></translation>
+        <translation>Robstify</translation>
     </message>
     <message>
         <source>Lyrics on the car screen</source>
-        <translation type="unfinished"></translation>
+        <translation>在車用螢幕上顯示歌詞</translation>
     </message>
     <message>
         <source>Ask lrclib.net for the lyrics of each track played (it receives the title, the artist and the duration) and show them in the car with Sailplay</source>
-        <translation type="unfinished"></translation>
+        <translation>向 lrclib.net 查詢每首播放音樂的歌詞（它會收到標題、藝術家和時長），並透過 Sailplay 顯示在車上</translation>
     </message>
 </context>
 <context>
     <name>Show</name>
     <message>
         <source>Remove from Library</source>
-        <translation type="unfinished"></translation>
+        <translation>從音樂庫移除</translation>
     </message>
     <message>
         <source>Save to Library</source>
-        <translation type="unfinished"></translation>
+        <translation>儲存到音樂庫</translation>
     </message>
     <message>
         <source>Play the Audiobook</source>
-        <translation type="unfinished"></translation>
+        <translation>播放有聲書</translation>
     </message>
     <message>
         <source>Play the Podcast</source>
-        <translation type="unfinished"></translation>
+        <translation>播放 Podcast</translation>
     </message>
     <message>
         <source>Audiobook</source>
-        <translation type="unfinished"></translation>
+        <translation>有聲書</translation>
     </message>
     <message>
         <source>Podcast</source>
-        <translation type="unfinished"></translation>
+        <translation>Podcast</translation>
     </message>
     <message>
         <source>chapters</source>
-        <translation type="unfinished"></translation>
+        <translation>章</translation>
     </message>
     <message>
         <source>episodes</source>
-        <translation type="unfinished"></translation>
+        <translation>集</translation>
     </message>
     <message>
         <source>Play</source>
-        <translation type="unfinished">播放</translation>
+        <translation>播放</translation>
     </message>
     <message>
         <source>Chapters</source>
-        <translation type="unfinished"></translation>
+        <translation>章節</translation>
     </message>
     <message>
         <source>Episodes</source>
-        <translation type="unfinished"></translation>
+        <translation>單集</translation>
     </message>
     <message>
         <source>No chapters found</source>
-        <translation type="unfinished"></translation>
+        <translation>未找到章節</translation>
     </message>
     <message>
         <source>No episodes found</source>
-        <translation type="unfinished"></translation>
+        <translation>未找到單集</translation>
     </message>
     <message>
         <source>Cannot load the chapters</source>
-        <translation type="unfinished"></translation>
+        <translation>無法載入章節</translation>
     </message>
     <message>
         <source>Cannot load the episodes</source>
-        <translation type="unfinished"></translation>
+        <translation>無法載入單集</translation>
     </message>
     <message>
         <source>Play Failed</source>
-        <translation type="unfinished">播放失敗</translation>
+        <translation>播放失敗</translation>
     </message>
     <message>
         <source>Failed</source>
-        <translation type="unfinished"></translation>
+        <translation>失敗</translation>
     </message>
 </context>
 <context>
     <name>SoloistSettings</name>
     <message>
         <source>Player on the phone (Soloist)</source>
-        <translation type="unfinished"></translation>
+        <translation>手機上的播放器 (Soloist)</translation>
     </message>
     <message>
         <source>Connected to your Spotify account</source>
-        <translation type="unfinished"></translation>
+        <translation>已連接到你的 Spotify 帳戶</translation>
     </message>
     <message>
         <source>Not paired: use Pair again</source>
-        <translation type="unfinished"></translation>
+        <translation>尚未配對：請使用「重新配對」</translation>
     </message>
     <message>
         <source>Soloist is not running</source>
-        <translation type="unfinished"></translation>
+        <translation>Soloist 未運行</translation>
     </message>
     <message>
         <source>Checking…</source>
-        <translation type="unfinished"></translation>
+        <translation>檢查中…</translation>
     </message>
     <message>
         <source>Pair again</source>
-        <translation type="unfinished"></translation>
+        <translation>重新配對</translation>
     </message>
     <message>
         <source>Starting…</source>
-        <translation type="unfinished"></translation>
+        <translation>啟動中…</translation>
     </message>
     <message>
         <source>Needed after a new key or if the phone no longer appears in Spotify. Then choose the phone in a Spotify app (computer, other phone) on the same Wi-Fi.</source>
-        <translation type="unfinished"></translation>
+        <translation>更換新金鑰後，或手機不再出現在 Spotify 中時需要執行。之後請在同一 Wi-Fi 下的 Spotify 應用程式（電腦、另一支手機）中選擇這支手機。</translation>
     </message>
     <message>
         <source>New Soloist key</source>
-        <translation type="unfinished"></translation>
+        <translation>新的 Soloist 金鑰</translation>
     </message>
     <message>
         <source>New Soloist key (spak_…)</source>
-        <translation type="unfinished"></translation>
+        <translation>新的 Soloist 金鑰 (spak_…)</translation>
     </message>
     <message>
         <source>Save the key</source>
-        <translation type="unfinished"></translation>
+        <translation>儲存金鑰</translation>
     </message>
     <message>
         <source>Saving the key and restarting Soloist…</source>
-        <translation type="unfinished"></translation>
+        <translation>正在儲存金鑰並重新啟動 Soloist…</translation>
     </message>
     <message>
         <source>Choose “%1” in a Spotify app on the same Wi-Fi (3 minutes).</source>
-        <translation type="unfinished"></translation>
+        <translation>請在同一 Wi-Fi 下的 Spotify 應用程式中選擇「%1」（3 分鐘內）。</translation>
     </message>
     <message>
         <source>Paired. Soloist is connected.</source>
-        <translation type="unfinished"></translation>
+        <translation>配對成功。Soloist 已連接。</translation>
     </message>
     <message>
         <source>No Spotify app chose the phone in time.</source>
-        <translation type="unfinished"></translation>
+        <translation>沒有 Spotify 應用程式在時限內選擇這支手機。</translation>
     </message>
     <message>
         <source>Save a Soloist key first.</source>
-        <translation type="unfinished"></translation>
+        <translation>請先儲存 Soloist 金鑰。</translation>
     </message>
     <message>
         <source>Soloist could not be started.</source>
-        <translation type="unfinished"></translation>
+        <translation>無法啟動 Soloist。</translation>
     </message>
     <message>
         <source>Key saved. Soloist is connected.</source>
-        <translation type="unfinished"></translation>
+        <translation>金鑰已儲存。Soloist 已連接。</translation>
     </message>
     <message>
         <source>Key saved. Now pair the phone again.</source>
-        <translation type="unfinished"></translation>
+        <translation>金鑰已儲存。現在請重新配對手機。</translation>
     </message>
     <message>
         <source>This is not a Soloist key (it starts with spak_).</source>
-        <translation type="unfinished"></translation>
+        <translation>這不是 Soloist 金鑰（金鑰以 spak_ 開頭）。</translation>
     </message>
     <message>
         <source>Key saved, but Soloist did not restart.</source>
-        <translation type="unfinished"></translation>
+        <translation>金鑰已儲存，但 Soloist 未重新啟動。</translation>
     </message>
 </context>
 <context>
@@ -1374,32 +1404,20 @@
         <translation>什麼也沒發現</translation>
     </message>
     <message>
-        <source>Top </source>
-        <translation type="vanished">熱榜</translation>
-    </message>
-    <message>
-        <source>Tracks</source>
-        <translation type="vanished">音樂</translation>
-    </message>
-    <message>
-        <source>Artists</source>
-        <translation type="vanished">藝術家</translation>
-    </message>
-    <message>
         <source>My Top</source>
-        <translation type="unfinished"></translation>
+        <translation>我的熱門</translation>
     </message>
     <message>
         <source>Show</source>
-        <translation type="unfinished"></translation>
+        <translation>顯示</translation>
     </message>
     <message>
         <source>Top Tracks</source>
-        <translation type="unfinished"></translation>
+        <translation>熱門音樂</translation>
     </message>
     <message>
         <source>Top Artists</source>
-        <translation type="unfinished"></translation>
+        <translation>熱門藝術家</translation>
     </message>
 </context>
 <context>
@@ -1424,10 +1442,6 @@
         <translation>已連接</translation>
     </message>
     <message>
-        <source>Failed to Refresh Authorization Token</source>
-        <translation type="vanished">刷新授權 Token失敗</translation>
-    </message>
-    <message>
         <source>Edit Playlist Details</source>
         <translation>編輯播放列表詳情</translation>
     </message>
@@ -1440,44 +1454,36 @@
         <translation>查看藝術家</translation>
     </message>
     <message>
-        <source>Lost Network Connection. Quit?</source>
-        <translation type="vanished">網路連接已斷開，是否退出？</translation>
-    </message>
-    <message>
         <source>Failed to transfer to</source>
         <translation>傳輸失敗</translation>
     </message>
     <message>
-        <source>There seems to be no network connection. Quit?</source>
-        <translation type="vanished">網路連接似乎斷開，是否退出？</translation>
-    </message>
-    <message>
         <source>Spotify error</source>
-        <translation type="unfinished"></translation>
+        <translation>Spotify 錯誤</translation>
     </message>
     <message>
         <source>Cannot reach Spotify: check the connection</source>
-        <translation type="unfinished"></translation>
+        <translation>無法連線到 Spotify：請檢查網路連線</translation>
     </message>
     <message>
         <source>Spotify asks you to log in again (Settings, Login)</source>
-        <translation type="unfinished"></translation>
+        <translation>Spotify 要求你重新登入（設定、登入）</translation>
     </message>
     <message>
         <source>Failed</source>
-        <translation type="unfinished"></translation>
+        <translation>失敗</translation>
     </message>
     <message>
         <source>Added to your library</source>
-        <translation type="unfinished"></translation>
+        <translation>已加入你的音樂庫</translation>
     </message>
     <message>
         <source>Removed from your library</source>
-        <translation type="unfinished"></translation>
+        <translation>已從你的音樂庫移除</translation>
     </message>
     <message>
         <source>Remove from your library?</source>
-        <translation type="unfinished"></translation>
+        <translation>要從你的音樂庫移除嗎？</translation>
     </message>
 </context>
 </TS>

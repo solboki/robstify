@@ -15,6 +15,8 @@
 #endif
 
 #include <QDir>
+#include <QLocale>
+#include <QTranslator>
 #include <QFile>
 #include <QFileInfo>
 #include <QProcess>
@@ -58,10 +60,44 @@ static void adoptHutspotData()
     copy.waitForFinished(5000);
 }
 
+// Sailfish looks for robstify-<language>.qm and robstify-<language>_<country>.qm.
+// That misses the catalogues named after a script (zh_Hans, zh_Hant) and a few
+// languages known under several codes, so the right one is chosen here.
+static QString catalogue()
+{
+    QString locale = QString::fromLatin1(qgetenv("LANG")).section('.', 0, 0).section('@', 0, 0);
+    if (locale.isEmpty() || locale == "C" || locale == "POSIX")
+        locale = QLocale().name();
+    const QString language = locale.section('_', 0, 0).toLower();
+    const QString rest = locale.section('_', 1).toUpper();
+    if (language == "zh") {
+        if (rest.contains("HK"))
+            return "zh_HK";
+        if (rest.contains("HANT") || rest.contains("TW") || rest.contains("MO"))
+            return "zh_Hant";
+        return "zh_Hans";
+    }
+    if (language == "no" || language == "nn")
+        return "nb";
+    if (language == "in")
+        return "id";
+    if (language == "iw")
+        return "he";
+    return language;
+}
+
 int main(int argc, char *argv[])
 {
     QGuiApplication * app = SailfishApp::application(argc,argv);
     QQuickView * view = SailfishApp::createView();
+
+    QTranslator *translator = new QTranslator(app);
+    if (translator->load("robstify-" + catalogue(), SailfishApp::pathTo("translations").toLocalFile())) {
+        app->installTranslator(translator);
+        qDebug() << "interface language:" << catalogue();
+    } else {
+        delete translator;
+    }
 
     QCoreApplication::setOrganizationName("solboki");
     QCoreApplication::setOrganizationDomain("solboki");

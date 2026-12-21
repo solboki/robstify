@@ -27,7 +27,7 @@ Librespot n'est pas utilisé : Spotify refuse depuis 2025-2026 les clés de déc
 | `src/`, `qml/`, `robstify.pro` | L'application : partie C++ (session Spotify, réseau, découverte) et interface |
 | `python/`, `dbus/` | Le service de la voiture pour Sailplay et les fichiers d'activation D-Bus |
 | `scripts/` | Scripts Soloist utilisés par la page Réglages (clé, appairage, état) |
-| `translations/` | Traductions de l'interface |
+| `translations/`, `tools/` | Traductions de l'interface (46 langues) et le script qui les entretient |
 | `rpm/`, `.github/workflows/` | Description du paquet, et le workflow qui construit les RPM et publie les Releases |
 | `tools/soloist-audiores/` | Programme d'accompagnement : lanceur de Soloist, correction du rôle audio, fichier de service systemd |
 | `tools/soloist-netwatch/` | Programme d'accompagnement : relance de Soloist après un changement de réseau |
@@ -57,13 +57,13 @@ Si Spotify cesse un jour de jouer, retéléchargez d'abord Soloist (limite de 90
 
 Avec [Harpoon](https://github.com/JuhaniLehtimaeki/Harpoon), scannez ce code (ou ajoutez `https://github.com/solboki/robstify`) pour installer le paquet et suivre ses mises à jour.
 
-Ou téléchargez `robstify-2.0.0-1.aarch64.rpm` depuis la page [Releases](https://github.com/solboki/robstify/releases), copiez-le sur le téléphone, puis dans un terminal :
+Ou téléchargez `robstify-2.1.0-1.aarch64.rpm` depuis la page [Releases](https://github.com/solboki/robstify/releases), copiez-le sur le téléphone, puis dans un terminal :
 
 ```
-devel-su pkcon install-local robstify-2.0.0-1.aarch64.rpm
+devel-su pkcon install-local robstify-2.1.0-1.aarch64.rpm
 ```
 
-Le paquet contient l'application, la traduction française et les autres, le service « Parcourir » de l'écran de la voiture avec ses fichiers d'activation D-Bus, et les scripts Soloist utilisés par la page Réglages (`/usr/share/robstify/scripts/`). Le bac à sable SailJail est désactivé, sinon la connexion serait redemandée à chaque lancement.
+Le paquet contient l'application, ses traductions, le service « Parcourir » de l'écran de la voiture avec ses fichiers d'activation D-Bus, et les scripts Soloist utilisés par la page Réglages (`/usr/share/robstify/scripts/`). Le bac à sable SailJail est désactivé, sinon la connexion serait redemandée à chaque lancement.
 
 **Vous venez du fork de Hutspot de ce dépôt (versions jusqu'à la 0.16.0) ?** À son premier lancement, Robstify reprend la session Spotify et les réglages de Hutspot : rien n'est à ressaisir. Les fichiers de Hutspot ne sont pas modifiés. Une fois que Robstify fonctionne, désinstallez Hutspot (`devel-su pkcon remove hutspot`) : sinon les deux applications partageraient une seule session Spotify, utiliseraient le même port local pour la connexion et apparaîtraient côte à côte sur l'écran de la voiture.
 
@@ -186,6 +186,7 @@ Le service peut aussi être essayé sans voiture ni compte Spotify : une applica
 | Version | Contenu |
 |---|---|
 | 2.0.0 | Première version sous le nom Robstify, comme projet à part entière. Un seul paquet RPM (application, service de la voiture, fichiers D-Bus, scripts Soloist) construit par GitHub Actions et publié dans les Releases, installable avec Harpoon. Nouveaux noms partout : programme `robstify`, réglages sous `/robstify/`, noms D-Bus `org.solboki.robstify` et `org.solboki.Robstify`. La session et les réglages du fork de Hutspot sont repris au premier lancement. Mêmes fonctions que le fork 0.16.0 |
+| 2.1.0 | Interface et textes de l'écran de la voiture en 46 langues. Le français, ainsi que les textes anciens de l'allemand, du finnois, de l'italien, du suédois et du chinois traditionnel, viennent de traducteurs humains ; tout le reste est de la traduction automatique non relue : les corrections sont bienvenues dans `translations/*.ts` (voir `tools/translations.py`) |
 
 ### Avant la 2.0.0 : le fork de Hutspot
 
@@ -232,6 +233,7 @@ Ces versions étaient livrées sous forme de fichiers à copier par-dessus le pa
 
 - **Données mobiles.** La découverte locale (mDNS) y est impossible : Spotify ne liste alors plus JollaPhone parmi les appareils, bien qu'il accepte toujours les commandes envoyées à son identifiant. Robstify rajoute lui-même dans la liste l'appareil choisi en dernier. Si cet appareil est un autre que le téléphone, il reste affiché même éteint.
 - **Parties fermées de l'API Spotify.** Spotify a fermé aux applications en mode développeur les nouveautés éditoriales, les catégories, les recommandations, la radio et le contenu des playlists dont on n'est pas propriétaire. La page « À la une » est reconstruite à partir de ce qui reste ouvert.
+- **Langues.** L'anglais britannique est la langue source. Seul le français est entièrement écrit par un humain ; les 45 autres langues sont pour l'essentiel des traductions automatiques que personne n'a relues.
 - **Identifiant d'application.** Celui qui est intégré à Robstify est hérité de Hutspot et appartient à l'auteur d'origine de Hutspot, limité à cinq utilisateurs : en l'état, le paquet ne convient pas à une large diffusion.
 
 ## Licences et crédits

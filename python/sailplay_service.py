@@ -90,40 +90,63 @@ TRACKS_FRESH_SECONDS = 300
 # Spotify needs a moment before the queue shows what was just asked
 SETTLE_MS = 700
 
-_FR = os.environ.get("LANG", "").startswith("fr")
-# key, French, English, how the entries are shown: "folder" opens the list of
-# tracks, "play" plays the entry, "queue" adds it to the queue
+# key, title, how the entries are shown: "folder" opens the list of tracks,
+# "play" plays the entry, "queue" adds it to the queue
 SECTIONS = [
-    ("albums", "Albums", "Albums", "folder"),
-    ("playlists", "Playlists", "Playlists", "folder"),
-    ("shows", "Podcasts", "Podcasts", "folder"),
-    ("audiobooks", "Livres audio", "Audiobooks", "play"),
-    ("recent", "Récents", "Recent", "queue"),
+    ("albums", "Albums", "folder"),
+    ("playlists", "Playlists", "folder"),
+    ("shows", "Podcasts", "folder"),
+    ("audiobooks", "Audiobooks", "play"),
+    ("recent", "Recent", "queue"),
 ]
 
 
-def _t(fr, en):
-    return fr if _FR else en
+def _catalogue():
+    """Language code of the phone, as the translation files are named."""
+    locale = os.environ.get("LANG", "").split(".")[0].split("@")[0]
+    language, _, rest = locale.partition("_")
+    language, rest = language.lower(), rest.upper()
+    if language == "zh":
+        if "HK" in rest:
+            return "zh_HK"
+        return "zh_Hant" if ("HANT" in rest or "TW" in rest or "MO" in rest) else "zh_Hans"
+    return {"no": "nb", "nn": "nb", "in": "id", "iw": "he"}.get(language, language)
+
+
+def _texts():
+    """Translations of the car texts (car_texts.json, written by
+    tools/translations.py from translations/*.ts) for the phone's language."""
+    try:
+        with open(os.path.join(os.path.dirname(os.path.abspath(__file__)),
+                               "car_texts.json"), encoding="utf-8") as table:
+            return json.load(table).get(_catalogue(), {})
+    except (OSError, ValueError):
+        return {}
+
+
+_TEXTS = _texts()
+
+
+def _t(english):
+    return _TEXTS.get(english) or english
 
 
 TEXT = {
-    "empty": _t("Ouvrez Robstify une fois sur le téléphone pour charger la bibliothèque",
-                "Open Robstify once on the phone to load the library"),
-    "folder_empty": _t("Rien ici", "Nothing here"),
-    "none": _t("Aucun résultat", "No results"),
-    "queue": _t("File d'attente", "Queue"),
-    "queue_empty": _t("Rien dans la file", "Nothing in the queue"),
-    "unreachable": _t("Spotify injoignable pour le moment", "Spotify cannot be reached for now"),
-    "tracks_hidden": _t("Spotify ne communique pas le contenu de cette playlist",
-                        "Spotify does not disclose the content of this playlist"),
-    "play_album": _t("Lire l'album", "Play the album"),
-    "play_playlist": _t("Lire la playlist", "Play the playlist"),
-    "play_all": _t("Tout lire", "Play all"),
-    "shuffle_on": _t("Aléatoire : oui", "Shuffle: on"),
-    "shuffle_off": _t("Aléatoire : non", "Shuffle: off"),
-    "repeat_off": _t("Répéter : non", "Repeat: off"),
-    "repeat_context": _t("Répéter : tout", "Repeat: all"),
-    "repeat_track": _t("Répéter : titre", "Repeat: track"),
+    "empty": _t("Open Robstify once on the phone to load the library"),
+    "folder_empty": _t("Nothing here"),
+    "none": _t("No results"),
+    "queue": _t("Queue"),
+    "queue_empty": _t("Nothing in the queue"),
+    "unreachable": _t("Spotify cannot be reached for now"),
+    "tracks_hidden": _t("Spotify does not disclose the content of this playlist"),
+    "play_album": _t("Play the album"),
+    "play_playlist": _t("Play the playlist"),
+    "play_all": _t("Play all"),
+    "shuffle_on": _t("Shuffle: on"),
+    "shuffle_off": _t("Shuffle: off"),
+    "repeat_off": _t("Repeat: off"),
+    "repeat_context": _t("Repeat: all"),
+    "repeat_track": _t("Repeat: track"),
 }
 
 
@@ -175,7 +198,7 @@ def _section(key):
 
 def _title(key):
     entry = _section(key)
-    return (entry[1] if _FR else entry[2]) if entry else key
+    return _t(entry[1]) if entry else key
 
 
 def _image(value):
@@ -320,7 +343,7 @@ def main():
         if lib is None:
             return content_page("root", "Spotify", [], message=TEXT["empty"], message_kind="info",
                                 version=shown["version"], **_hints(side=QUEUE))
-        folders = [content_item(key, _title(key)) for key, _fr, _en, _mode in SECTIONS if lib.get(key)]
+        folders = [content_item(key, _title(key)) for key, _title_en, _mode in SECTIONS if lib.get(key)]
         return content_page("root", "Spotify", folders, search_enabled=True,
                             message="" if folders else TEXT["empty"],
                             message_kind="none" if folders else "info", version=shown["version"],
@@ -344,7 +367,7 @@ def main():
         lib = load_library() or {}
         q = query.casefold()
         rows, seen = [], set()
-        for key, _fr, _en, mode in SECTIONS:
+        for key, _title_en, mode in SECTIONS:
             for e in lib.get(key, []):
                 text = ("%s %s" % (e.get("title", ""), e.get("subtitle", ""))).casefold()
                 if q in text and e.get("uri") and e.get("uri") not in seen:
@@ -354,7 +377,7 @@ def main():
 
     def library_entry(uri):
         lib = load_library() or {}
-        for key, _fr, _en, _mode in SECTIONS:
+        for key, _title_en, _mode in SECTIONS:
             for e in lib.get(key, []):
                 if e.get("uri") == uri:
                     return e

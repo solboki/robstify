@@ -13,7 +13,7 @@
 TARGET = robstify
 
 # Shown on the About page; the RPM spec passes its own Version here.
-isEmpty(VERSION): VERSION = 2.0.0
+isEmpty(VERSION): VERSION = 2.1.0
 DEFINES += APP_VERSION=\\\"$$VERSION\\\"
 
 CONFIG += sailfishapp
@@ -93,13 +93,9 @@ SAILFISHAPP_ICONS = 86x86 108x108 128x128 256x256
 # following CONFIG line
 CONFIG += sailfishapp_i18n
 
-TRANSLATIONS += translations/robstify.ts \
-    translations/robstify-de.ts \
-    translations/robstify-fi.ts \
-    translations/robstify-it.ts \
-    translations/robstify-sv.ts \
-    translations/robstify-fr.ts \
-    translations/robstify-zh.ts
+# robstify.ts holds the source strings; one file per language beside it
+# (maintained by tools/translations.py).
+TRANSLATIONS += translations/robstify.ts $$files(translations/robstify-*.ts)
 
 HEADERS += \
     src/networkfix.h \
@@ -160,7 +156,7 @@ CONFIG += console
 
 # Car screen (Sailplay): "Browse" service and D-Bus activation of both the
 # service and the application. Unused when Sailplay is not installed.
-carservice.files = python/sailplay_service.py
+carservice.files = python/sailplay_service.py python/car_texts.json
 carservice.path = /usr/share/$${TARGET}/python
 dbusservices.files = dbus/org.solboki.Robstify.service dbus/org.solboki.robstify.service
 dbusservices.path = /usr/share/dbus-1/services

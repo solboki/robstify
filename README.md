@@ -27,7 +27,7 @@ Librespot is not used: since 2025-2026 Spotify refuses decryption keys to recent
 | `src/`, `qml/`, `robstify.pro` | The application: C++ part (Spotify session, network, discovery) and interface |
 | `python/`, `dbus/` | The car service for Sailplay and the D-Bus activation files |
 | `scripts/` | Soloist helpers used by the Settings page (key, pairing, state) |
-| `translations/` | Interface translations |
+| `translations/`, `tools/` | Interface translations (46 languages) and the script that maintains them |
 | `rpm/`, `.github/workflows/` | Package description, and the workflow that builds the RPMs and publishes the Releases |
 | `tools/soloist-audiores/` | Companion program: Soloist launcher, audio-role fix, systemd service file |
 | `tools/soloist-netwatch/` | Companion program: restarts Soloist after a network change |
@@ -57,13 +57,13 @@ If Spotify stops playing one day, download Soloist again first (90-day limit).
 
 With [Harpoon](https://github.com/JuhaniLehtimaeki/Harpoon), scan this code (or add `https://github.com/solboki/robstify`) to install the package and follow its updates.
 
-Or download `robstify-2.0.0-1.aarch64.rpm` from the [Releases](https://github.com/solboki/robstify/releases) page, copy it to the phone, then in a terminal:
+Or download `robstify-2.1.0-1.aarch64.rpm` from the [Releases](https://github.com/solboki/robstify/releases) page, copy it to the phone, then in a terminal:
 
 ```
-devel-su pkcon install-local robstify-2.0.0-1.aarch64.rpm
+devel-su pkcon install-local robstify-2.1.0-1.aarch64.rpm
 ```
 
-The package contains the application, the French and other translations, the "Browse" service for the car screen with its D-Bus activation files, and the Soloist scripts used by the Settings page (`/usr/share/robstify/scripts/`). The SailJail sandbox is disabled, otherwise the login would be asked again at every start.
+The package contains the application, its translations, the "Browse" service for the car screen with its D-Bus activation files, and the Soloist scripts used by the Settings page (`/usr/share/robstify/scripts/`). The SailJail sandbox is disabled, otherwise the login would be asked again at every start.
 
 **Coming from the Hutspot fork of this repository (versions up to 0.16.0)?** On its first start Robstify takes over the Spotify session and the settings of Hutspot, so nothing has to be entered again. Hutspot's own files are left untouched. Once Robstify works, remove Hutspot (`devel-su pkcon remove hutspot`): both applications would otherwise share one Spotify session, use the same local port to log in, and appear side by side on the car screen.
 
@@ -186,6 +186,7 @@ The service can also be exercised without a car and without a Spotify account: a
 | Version | Content |
 |---|---|
 | 2.0.0 | First version under the name Robstify, as a project of its own. One RPM package (application, car service, D-Bus files, Soloist scripts) built by GitHub Actions and published in the Releases, installable with Harpoon. New names everywhere: program `robstify`, settings under `/robstify/`, D-Bus names `org.solboki.robstify` and `org.solboki.Robstify`. The session and the settings of the Hutspot fork are taken over on the first start. Same features as the fork 0.16.0 |
+| 2.1.0 | Interface and car screen texts in 46 languages. French, and the older texts of German, Finnish, Italian, Swedish and Traditional Chinese, come from human translators; everything else is machine translation, not proofread: corrections are welcome in `translations/*.ts` (see `tools/translations.py`) |
 
 ### Before 2.0.0: the Hutspot fork
 
@@ -232,6 +233,7 @@ These versions were delivered as files to copy over the Hutspot package from Chu
 
 - **Mobile data.** Local discovery (mDNS) is impossible there: Spotify then no longer lists JollaPhone among the devices, although it still accepts commands sent to its identifier. Robstify adds the last chosen device to the list itself. If that device is not the phone, it stays listed even when switched off.
 - **Closed parts of the Spotify API.** For applications in developer mode Spotify has closed editorial new releases, categories, recommendations, radio, and the content of playlists one does not own. The "Featured" page is rebuilt from what remains open.
+- **Languages.** British English is the source language. Only French is fully written by a human; the 45 other languages are mostly machine translations that nobody proofread.
 - **Application ID.** The one built into Robstify is inherited from Hutspot and belongs to Hutspot's original author, limited to five users: as it stands, the package is not suitable for wide distribution.
 
 ## Licences and credits
