@@ -1,3 +1,0 @@
-[D-BUS Service]
-Name=org.solboki.Hutspot
-Exec=/usr/bin/python3 /usr/share/hutspot/python/sailplay_service.py

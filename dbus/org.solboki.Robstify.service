@@ -1,0 +1,3 @@
+[D-BUS Service]
+Name=org.solboki.Robstify
+Exec=/usr/bin/python3 /usr/share/robstify/python/sailplay_service.py

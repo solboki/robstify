@@ -1,0 +1,18 @@
+[Desktop Entry]
+Type=Application
+X-Nemo-Application-Type=silica-qt5
+Icon=robstify
+Exec=robstify
+Name=Robstify
+# Audio player: Sailplay opens it as the music app of the car screen
+Categories=AudioVideo;Audio;Player;
+# Sailplay (car screen): "Browse" and "Queue" buttons of the Music card
+X-Sailplay-ApiVersion=1
+X-Sailplay-Service=org.solboki.Robstify
+X-Sailplay-ObjectPath=/org/sailplay/v1/App
+X-Sailplay-Presentation=template
+X-Sailplay-Capabilities=content;queue;
+X-Sailplay-BackgroundService=org.solboki.robstify
+
+[X-Sailjail]
+Sandboxing=Disabled
