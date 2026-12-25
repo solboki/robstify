@@ -57,10 +57,10 @@ If Spotify stops playing one day, download Soloist again first (90-day limit).
 
 With [Harpoon](https://github.com/JuhaniLehtimaeki/Harpoon), scan this code (or add `https://github.com/solboki/robstify`) to install the package and follow its updates.
 
-Or download `robstify-2.1.0-1.aarch64.rpm` from the [Releases](https://github.com/solboki/robstify/releases) page, copy it to the phone, then in a terminal:
+Or download `robstify-2.1.1-1.aarch64.rpm` from the [Releases](https://github.com/solboki/robstify/releases) page, copy it to the phone, then in a terminal:
 
 ```
-devel-su pkcon install-local robstify-2.1.0-1.aarch64.rpm
+devel-su pkcon install-local robstify-2.1.1-1.aarch64.rpm
 ```
 
 The package contains the application, its translations, the "Browse" service for the car screen with its D-Bus activation files, and the Soloist scripts used by the Settings page (`/usr/share/robstify/scripts/`). The SailJail sandbox is disabled, otherwise the login would be asked again at every start.
@@ -187,6 +187,7 @@ The service can also be exercised without a car and without a Spotify account: a
 |---|---|
 | 2.0.0 | First version under the name Robstify, as a project of its own. One RPM package (application, car service, D-Bus files, Soloist scripts) built by GitHub Actions and published in the Releases, installable with Harpoon. New names everywhere: program `robstify`, settings under `/robstify/`, D-Bus names `org.solboki.robstify` and `org.solboki.Robstify`. The session and the settings of the Hutspot fork are taken over on the first start. Same features as the fork 0.16.0 |
 | 2.1.0 | Interface and car screen texts in 46 languages. French, and the older texts of German, Finnish, Italian, Swedish and Traditional Chinese, come from human translators; everything else is machine translation, not proofread: corrections are welcome in `translations/*.ts` (see `tools/translations.py`) |
+| 2.1.1 | Car screen: the Albums, Playlists, Podcasts, Audiobooks and Recent pages of Browse were empty since 2.1.0. |
 
 ### Before 2.0.0: the Hutspot fork
 

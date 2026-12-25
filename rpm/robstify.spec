@@ -6,7 +6,7 @@
 
 Name:       robstify
 Summary:    Spotify remote control for Sailfish OS
-Version:    2.1.0
+Version:    2.1.1
 Release:    1
 Group:      Applications/Multimedia
 License:    MIT
@@ -69,6 +69,9 @@ desktop-file-install --delete-original \
 %{_datadir}/dbus-1/services/org.solboki.robstify.service
 
 %changelog
+* Fri Dec 25 2026 Boris Solodki <solboki@solodki.fr> - 2.1.1-1
+- Car screen: the Albums, Playlists, Podcasts, Audiobooks and Recent pages were empty since 2.1.0
+
 * Tue Dec 22 2026 Boris Solodki <solboki@solodki.fr> - 2.1.0-1
 - Interface and car screen texts in 46 languages
 

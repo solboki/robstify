@@ -57,10 +57,10 @@ Si Spotify cesse un jour de jouer, retéléchargez d'abord Soloist (limite de 90
 
 Avec [Harpoon](https://github.com/JuhaniLehtimaeki/Harpoon), scannez ce code (ou ajoutez `https://github.com/solboki/robstify`) pour installer le paquet et suivre ses mises à jour.
 
-Ou téléchargez `robstify-2.1.0-1.aarch64.rpm` depuis la page [Releases](https://github.com/solboki/robstify/releases), copiez-le sur le téléphone, puis dans un terminal :
+Ou téléchargez `robstify-2.1.1-1.aarch64.rpm` depuis la page [Releases](https://github.com/solboki/robstify/releases), copiez-le sur le téléphone, puis dans un terminal :
 
 ```
-devel-su pkcon install-local robstify-2.1.0-1.aarch64.rpm
+devel-su pkcon install-local robstify-2.1.1-1.aarch64.rpm
 ```
 
 Le paquet contient l'application, ses traductions, le service « Parcourir » de l'écran de la voiture avec ses fichiers d'activation D-Bus, et les scripts Soloist utilisés par la page Réglages (`/usr/share/robstify/scripts/`). Le bac à sable SailJail est désactivé, sinon la connexion serait redemandée à chaque lancement.
@@ -187,6 +187,7 @@ Le service peut aussi être essayé sans voiture ni compte Spotify : une applica
 |---|---|
 | 2.0.0 | Première version sous le nom Robstify, comme projet à part entière. Un seul paquet RPM (application, service de la voiture, fichiers D-Bus, scripts Soloist) construit par GitHub Actions et publié dans les Releases, installable avec Harpoon. Nouveaux noms partout : programme `robstify`, réglages sous `/robstify/`, noms D-Bus `org.solboki.robstify` et `org.solboki.Robstify`. La session et les réglages du fork de Hutspot sont repris au premier lancement. Mêmes fonctions que le fork 0.16.0 |
 | 2.1.0 | Interface et textes de l'écran de la voiture en 46 langues. Le français, ainsi que les textes anciens de l'allemand, du finnois, de l'italien, du suédois et du chinois traditionnel, viennent de traducteurs humains ; tout le reste est de la traduction automatique non relue : les corrections sont bienvenues dans `translations/*.ts` (voir `tools/translations.py`) |
+| 2.1.1 | Écran de la voiture : les pages Albums, Playlists, Podcasts, Livres audio et Récents de Parcourir étaient vides depuis la 2.1.0. |
 
 ### Avant la 2.0.0 : le fork de Hutspot
 

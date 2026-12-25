@@ -13,7 +13,7 @@
 TARGET = robstify
 
 # Shown on the About page; the RPM spec passes its own Version here.
-isEmpty(VERSION): VERSION = 2.1.0
+isEmpty(VERSION): VERSION = 2.1.1
 DEFINES += APP_VERSION=\\\"$$VERSION\\\"
 
 CONFIG += sailfishapp

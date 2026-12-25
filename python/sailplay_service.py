@@ -358,7 +358,7 @@ def main():
 
     def section_page(key, offset, limit):
         lib = load_library() or {}
-        mode = _section(key)[3]
+        mode = _section(key)[2]
         rows = [library_row(mode, e, shown["playing"]) for e in lib.get(key, []) if e.get("uri")]
         return listing(key, _title(key), rows, offset, limit,
                        "list" if mode == "queue" else "wide", TEXT["folder_empty"])
