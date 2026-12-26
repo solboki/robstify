@@ -48,6 +48,8 @@ Page {
 
             SoloistSettings {}
 
+            SpotifyApplicationSettings {}
+
             SectionHeader { text: qsTr("Robstify") }
 
             TextField {

@@ -1372,6 +1372,29 @@
     </message>
 </context>
 <context>
+    <name>SpotifyApplicationSettings</name>
+    <message>
+        <source>Spotify application</source>
+        <translation>Spotify-alkalmazás</translation>
+    </message>
+    <message>
+        <source>Spotify limits the built-in application to a few accounts. If you cannot sign in, create an application of your own on developer.spotify.com with the redirect address %1, then enter its client ID here.</source>
+        <translation>A Spotify néhány fiókra korlátozza a beépített alkalmazást. Ha nem tud bejelentkezni, hozzon létre saját alkalmazást a developer.spotify.com oldalon a(z) %1 átirányítási címmel, majd írja be ide annak ügyfél-azonosítóját.</translation>
+    </message>
+    <message>
+        <source>Client ID (empty: built-in application)</source>
+        <translation>Ügyfél-azonosító (üres: beépített alkalmazás)</translation>
+    </message>
+    <message>
+        <source>Save and sign in</source>
+        <translation>Mentés és bejelentkezés</translation>
+    </message>
+    <message>
+        <source>This is not a client ID: 32 letters and digits are expected.</source>
+        <translation>Ez nem ügyfél-azonosító: 32 betű és számjegy szükséges.</translation>
+    </message>
+</context>
+<context>
     <name>SpotifyController</name>
     <message>
         <source>Play Failed</source>

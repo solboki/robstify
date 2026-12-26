@@ -1372,6 +1372,29 @@
     </message>
 </context>
 <context>
+    <name>SpotifyApplicationSettings</name>
+    <message>
+        <source>Spotify application</source>
+        <translation>برنامهٔ Spotify</translation>
+    </message>
+    <message>
+        <source>Spotify limits the built-in application to a few accounts. If you cannot sign in, create an application of your own on developer.spotify.com with the redirect address %1, then enter its client ID here.</source>
+        <translation>Spotify برنامهٔ داخلی را به چند حساب محدود می‌کند. اگر نمی‌توانید وارد شوید، در developer.spotify.com برنامهٔ خودتان را با نشانی تغییر مسیر %1 بسازید و شناسهٔ کلاینت آن را اینجا وارد کنید.</translation>
+    </message>
+    <message>
+        <source>Client ID (empty: built-in application)</source>
+        <translation>شناسهٔ کلاینت (خالی: برنامهٔ داخلی)</translation>
+    </message>
+    <message>
+        <source>Save and sign in</source>
+        <translation>ذخیره و ورود</translation>
+    </message>
+    <message>
+        <source>This is not a client ID: 32 letters and digits are expected.</source>
+        <translation>این شناسهٔ کلاینت نیست: ۳۲ حرف و رقم لازم است.</translation>
+    </message>
+</context>
+<context>
     <name>SpotifyController</name>
     <message>
         <source>Play Failed</source>

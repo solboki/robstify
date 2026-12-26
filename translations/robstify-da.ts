@@ -1372,6 +1372,29 @@
     </message>
 </context>
 <context>
+    <name>SpotifyApplicationSettings</name>
+    <message>
+        <source>Spotify application</source>
+        <translation>Spotify-applikation</translation>
+    </message>
+    <message>
+        <source>Spotify limits the built-in application to a few accounts. If you cannot sign in, create an application of your own on developer.spotify.com with the redirect address %1, then enter its client ID here.</source>
+        <translation>Spotify begrænser den indbyggede applikation til nogle få konti. Hvis du ikke kan logge ind, så opret din egen applikation på developer.spotify.com med omdirigeringsadressen %1, og indtast dens klient-id her.</translation>
+    </message>
+    <message>
+        <source>Client ID (empty: built-in application)</source>
+        <translation>Klient-id (tom: indbygget applikation)</translation>
+    </message>
+    <message>
+        <source>Save and sign in</source>
+        <translation>Gem og log ind</translation>
+    </message>
+    <message>
+        <source>This is not a client ID: 32 letters and digits are expected.</source>
+        <translation>Dette er ikke et klient-id: der forventes 32 bogstaver og cifre.</translation>
+    </message>
+</context>
+<context>
     <name>SpotifyController</name>
     <message>
         <source>Play Failed</source>

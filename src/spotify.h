@@ -27,6 +27,10 @@ public slots:
     Q_INVOKABLE void refreshToken();
     Q_INVOKABLE int getExpires();
     Q_INVOKABLE bool isLinked();
+    // Personal Spotify application ("client ID") of the user; empty: the
+    // application registered by the author of Hutspot.
+    Q_INVOKABLE QString personalClientId();
+    Q_INVOKABLE bool setPersonalClientId(const QString &value);
 
 private slots:
     void onLinkedChanged();
@@ -38,6 +42,7 @@ private slots:
 
 private:
     O2Spotify * o2Spotify;
+    void applyClientId();
 };
 
 #endif // SPOTIFY_H

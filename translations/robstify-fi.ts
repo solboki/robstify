@@ -1383,6 +1383,29 @@
     </message>
 </context>
 <context>
+    <name>SpotifyApplicationSettings</name>
+    <message>
+        <source>Spotify application</source>
+        <translation>Spotify-sovellus</translation>
+    </message>
+    <message>
+        <source>Spotify limits the built-in application to a few accounts. If you cannot sign in, create an application of your own on developer.spotify.com with the redirect address %1, then enter its client ID here.</source>
+        <translation>Spotify rajoittaa sisäänrakennetun sovelluksen muutamaan tiliin. Jos et pysty kirjautumaan, luo oma sovellus osoitteessa developer.spotify.com uudelleenohjausosoitteella %1 ja kirjoita sen asiakastunnus tähän.</translation>
+    </message>
+    <message>
+        <source>Client ID (empty: built-in application)</source>
+        <translation>Asiakastunnus (tyhjä: sisäänrakennettu sovellus)</translation>
+    </message>
+    <message>
+        <source>Save and sign in</source>
+        <translation>Tallenna ja kirjaudu</translation>
+    </message>
+    <message>
+        <source>This is not a client ID: 32 letters and digits are expected.</source>
+        <translation>Tämä ei ole asiakastunnus: odotetaan 32 kirjainta ja numeroa.</translation>
+    </message>
+</context>
+<context>
     <name>SpotifyController</name>
     <message>
         <source>Play Failed</source>

@@ -1372,6 +1372,29 @@
     </message>
 </context>
 <context>
+    <name>SpotifyApplicationSettings</name>
+    <message>
+        <source>Spotify application</source>
+        <translation>Aplikasi Spotify</translation>
+    </message>
+    <message>
+        <source>Spotify limits the built-in application to a few accounts. If you cannot sign in, create an application of your own on developer.spotify.com with the redirect address %1, then enter its client ID here.</source>
+        <translation>Spotify mengehadkan aplikasi terbina dalam kepada beberapa akaun sahaja. Jika anda tidak dapat log masuk, cipta aplikasi anda sendiri di developer.spotify.com dengan alamat ubah hala %1, kemudian masukkan ID klien di sini.</translation>
+    </message>
+    <message>
+        <source>Client ID (empty: built-in application)</source>
+        <translation>ID klien (kosong: aplikasi terbina dalam)</translation>
+    </message>
+    <message>
+        <source>Save and sign in</source>
+        <translation>Simpan dan log masuk</translation>
+    </message>
+    <message>
+        <source>This is not a client ID: 32 letters and digits are expected.</source>
+        <translation>Ini bukan ID klien: 32 huruf dan digit dijangka.</translation>
+    </message>
+</context>
+<context>
     <name>SpotifyController</name>
     <message>
         <source>Play Failed</source>

@@ -1372,6 +1372,29 @@
     </message>
 </context>
 <context>
+    <name>SpotifyApplicationSettings</name>
+    <message>
+        <source>Spotify application</source>
+        <translation>Programu ya Spotify</translation>
+    </message>
+    <message>
+        <source>Spotify limits the built-in application to a few accounts. If you cannot sign in, create an application of your own on developer.spotify.com with the redirect address %1, then enter its client ID here.</source>
+        <translation>Spotify huruhusu akaunti chache tu kutumia programu iliyojengwa ndani. Ikiwa huwezi kuingia, unda programu yako mwenyewe kwenye developer.spotify.com ukitumia anwani ya kuelekeza %1, kisha weka hapa kitambulisho chake cha mteja.</translation>
+    </message>
+    <message>
+        <source>Client ID (empty: built-in application)</source>
+        <translation>Kitambulisho cha mteja (tupu: programu iliyojengwa ndani)</translation>
+    </message>
+    <message>
+        <source>Save and sign in</source>
+        <translation>Hifadhi na uingie</translation>
+    </message>
+    <message>
+        <source>This is not a client ID: 32 letters and digits are expected.</source>
+        <translation>Hiki si kitambulisho cha mteja: herufi na tarakimu 32 zinatarajiwa.</translation>
+    </message>
+</context>
+<context>
     <name>SpotifyController</name>
     <message>
         <source>Play Failed</source>

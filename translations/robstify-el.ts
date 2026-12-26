@@ -1372,6 +1372,29 @@
     </message>
 </context>
 <context>
+    <name>SpotifyApplicationSettings</name>
+    <message>
+        <source>Spotify application</source>
+        <translation>Εφαρμογή Spotify</translation>
+    </message>
+    <message>
+        <source>Spotify limits the built-in application to a few accounts. If you cannot sign in, create an application of your own on developer.spotify.com with the redirect address %1, then enter its client ID here.</source>
+        <translation>Το Spotify περιορίζει την ενσωματωμένη εφαρμογή σε λίγους λογαριασμούς. Αν δεν μπορείτε να συνδεθείτε, δημιουργήστε δική σας εφαρμογή στο developer.spotify.com με διεύθυνση ανακατεύθυνσης %1 και εισαγάγετε εδώ το αναγνωριστικό πελάτη της.</translation>
+    </message>
+    <message>
+        <source>Client ID (empty: built-in application)</source>
+        <translation>Αναγνωριστικό πελάτη (κενό: ενσωματωμένη εφαρμογή)</translation>
+    </message>
+    <message>
+        <source>Save and sign in</source>
+        <translation>Αποθήκευση και σύνδεση</translation>
+    </message>
+    <message>
+        <source>This is not a client ID: 32 letters and digits are expected.</source>
+        <translation>Αυτό δεν είναι αναγνωριστικό πελάτη: αναμένονται 32 γράμματα και ψηφία.</translation>
+    </message>
+</context>
+<context>
     <name>SpotifyController</name>
     <message>
         <source>Play Failed</source>

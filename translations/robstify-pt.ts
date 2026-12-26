@@ -1372,6 +1372,29 @@
     </message>
 </context>
 <context>
+    <name>SpotifyApplicationSettings</name>
+    <message>
+        <source>Spotify application</source>
+        <translation>Aplicação Spotify</translation>
+    </message>
+    <message>
+        <source>Spotify limits the built-in application to a few accounts. If you cannot sign in, create an application of your own on developer.spotify.com with the redirect address %1, then enter its client ID here.</source>
+        <translation>O Spotify limita a aplicação integrada a algumas contas. Se não conseguir iniciar sessão, crie a sua própria aplicação em developer.spotify.com com o endereço de redirecionamento %1 e introduza aqui o respetivo ID de cliente.</translation>
+    </message>
+    <message>
+        <source>Client ID (empty: built-in application)</source>
+        <translation>ID de cliente (vazio: aplicação integrada)</translation>
+    </message>
+    <message>
+        <source>Save and sign in</source>
+        <translation>Guardar e iniciar sessão</translation>
+    </message>
+    <message>
+        <source>This is not a client ID: 32 letters and digits are expected.</source>
+        <translation>Isto não é um ID de cliente: são esperadas 32 letras e algarismos.</translation>
+    </message>
+</context>
+<context>
     <name>SpotifyController</name>
     <message>
         <source>Play Failed</source>

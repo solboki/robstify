@@ -3,6 +3,9 @@
 #include <QDesktopServices>
 #include <QDebug>
 
+#include <QRegExp>
+#include <QSettings>
+
 #include "spotify.h"
 
 #include "o2/o0globals.h"
@@ -34,8 +37,7 @@ const char O2_REPLY_CONTENT[] =
 Spotify::Spotify(QObject *parent) : QObject(parent)
 {
     o2Spotify = new O2Spotify(this);
-    o2Spotify->setClientId(O2_CONSUMER_KEY);
-    o2Spotify->setClientSecret(O2_CONSUMER_SECRET);
+    applyClientId();
     o2Spotify->setLocalPort(localPort);
 
     // Create a store object for writing the received tokens
@@ -134,4 +136,47 @@ void Spotify::onLinkingFailed() {
 
 bool Spotify::isLinked() {
     return o2Spotify->linked();
+}
+
+// --- Personal Spotify application -------------------------------------------
+// Spotify limits the application registered for Hutspot to a handful of
+// accounts. Anyone else registers an application of their own on
+// developer.spotify.com and gives its client ID here. Such an application
+// has no secret in Robstify: its login is protected by PKCE.
+
+const char PERSONAL_CLIENT_ID_KEY[] = "spotify_personal/client_id";
+
+QString Spotify::personalClientId() {
+    return QSettings().value(PERSONAL_CLIENT_ID_KEY).toString();
+}
+
+void Spotify::applyClientId() {
+    QString personal = personalClientId();
+    if (personal.isEmpty()) {
+        o2Spotify->setClientId(O2_CONSUMER_KEY);
+        o2Spotify->setClientSecret(O2_CONSUMER_SECRET);
+    } else {
+        o2Spotify->setClientId(personal);
+        o2Spotify->setClientSecret(QString());
+    }
+}
+
+// Returns false when the value does not look like a client ID (32 letters
+// and digits). The sessions are stored per client ID: going back to an
+// earlier one finds its session again.
+bool Spotify::setPersonalClientId(const QString &value) {
+    QString candidate = value.trimmed();
+    if (!candidate.isEmpty() && !QRegExp("[0-9A-Za-z]{32}").exactMatch(candidate))
+        return false;
+    if (candidate == personalClientId())
+        return true;
+    QSettings settings;
+    if (candidate.isEmpty())
+        settings.remove(PERSONAL_CLIENT_ID_KEY);
+    else
+        settings.setValue(PERSONAL_CLIENT_ID_KEY, candidate);
+    settings.sync();
+    applyClientId();
+    emit linkedChanged();
+    return true;
 }

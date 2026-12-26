@@ -163,6 +163,7 @@ protected:
     QString scope_;
     QString code_;
     QString localhostPolicy_;
+    QString codeVerifier_;   // PKCE, only while a login is under way
     QString apiKey_;
     QNetworkAccessManager *manager_;
     O2ReplyList timedReplies_;

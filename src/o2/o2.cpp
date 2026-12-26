@@ -9,6 +9,7 @@
 #include "../networkfix.h"
 #include <QDateTime>
 #include <QCryptographicHash>
+#include <QFile>
 #include <QTimer>
 #include <QVariantMap>
 
@@ -191,6 +192,26 @@ void O2::link() {
         parameters.append(qMakePair(QString(O2_OAUTH2_CLIENT_ID), clientId_));
         parameters.append(qMakePair(QString(O2_OAUTH2_REDIRECT_URI), redirectUri_));
         parameters.append(qMakePair(QString(O2_OAUTH2_SCOPE), scope_.replace( " ", "+" )));
+        // Without a client secret (a personal Spotify application), the
+        // authorisation code is protected by PKCE (RFC 7636) instead.
+        codeVerifier_.clear();
+        if (grantFlow_ == GrantFlowAuthorizationCode && clientSecret_.isEmpty()) {
+            QByteArray random;
+            QFile source("/dev/urandom");
+            if (source.open(QIODevice::ReadOnly | QIODevice::Unbuffered))
+                random = source.read(48);
+            if (random.size() != 48) {
+                qWarning() << "O2::link: no random source for PKCE";
+                Q_EMIT linkingFailed();
+                return;
+            }
+            codeVerifier_ = QString::fromLatin1(
+                random.toBase64(QByteArray::Base64UrlEncoding | QByteArray::OmitTrailingEquals));
+            QByteArray challenge = QCryptographicHash::hash(codeVerifier_.toLatin1(), QCryptographicHash::Sha256)
+                .toBase64(QByteArray::Base64UrlEncoding | QByteArray::OmitTrailingEquals);
+            parameters.append(qMakePair(QString("code_challenge_method"), QString("S256")));
+            parameters.append(qMakePair(QString("code_challenge"), QString::fromLatin1(challenge)));
+        }
         if ( !apiKey_.isEmpty() )
             parameters.append(qMakePair(QString(O2_OAUTH2_API_KEY), apiKey_));
         foreach (QString key, extraRequestParams().keys()) {
@@ -239,7 +260,7 @@ void O2::unlink() {
 }
 
 void O2::onVerificationReceived(const QMap<QString, QString> response) {
-    qDebug() << "O2::onVerificationReceived:" << response;
+    qDebug() << "O2::onVerificationReceived:" << response.keys();   // never the code itself
     qDebug() << "O2::onVerificationReceived: Emitting closeBrowser()";
     Q_EMIT closeBrowser();
 
@@ -263,12 +284,15 @@ void O2::onVerificationReceived(const QMap<QString, QString> response) {
         QMap<QString, QString> parameters;
         parameters.insert(O2_OAUTH2_GRANT_TYPE_CODE, code());
         parameters.insert(O2_OAUTH2_CLIENT_ID, clientId_);
-        parameters.insert(O2_OAUTH2_CLIENT_SECRET, clientSecret_);
+        if (clientSecret_.isEmpty())
+            parameters.insert("code_verifier", codeVerifier_);
+        else
+            parameters.insert(O2_OAUTH2_CLIENT_SECRET, clientSecret_);
+        codeVerifier_.clear();
         parameters.insert(O2_OAUTH2_REDIRECT_URI, redirectUri_);
         parameters.insert(O2_OAUTH2_GRANT_TYPE, O2_AUTHORIZATION_CODE);
         QByteArray data = buildRequestBody(parameters);
 
-        qDebug() << QString("O2::onVerificationReceived: Exchange access code data:\n%1").arg(QString(data));
 
         QNetworkReply *tokenReply = manager_->post(tokenRequest, data);
         timedReplies_.add(tokenReply);
@@ -430,7 +454,8 @@ void O2::refresh() {
     refreshRequest.setHeader(QNetworkRequest::ContentTypeHeader, O2_MIME_TYPE_XFORM);
     QMap<QString, QString> parameters;
     parameters.insert(O2_OAUTH2_CLIENT_ID, clientId_);
-    parameters.insert(O2_OAUTH2_CLIENT_SECRET, clientSecret_);
+    if (!clientSecret_.isEmpty())
+        parameters.insert(O2_OAUTH2_CLIENT_SECRET, clientSecret_);
     parameters.insert(O2_OAUTH2_REFRESH_TOKEN, refreshToken());
     parameters.insert(O2_OAUTH2_GRANT_TYPE, O2_OAUTH2_REFRESH_TOKEN);
 

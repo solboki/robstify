@@ -1372,6 +1372,29 @@
     </message>
 </context>
 <context>
+    <name>SpotifyApplicationSettings</name>
+    <message>
+        <source>Spotify application</source>
+        <translation>Aplikace Spotify</translation>
+    </message>
+    <message>
+        <source>Spotify limits the built-in application to a few accounts. If you cannot sign in, create an application of your own on developer.spotify.com with the redirect address %1, then enter its client ID here.</source>
+        <translation>Spotify omezuje vestavěnou aplikaci na několik účtů. Pokud se nemůžete přihlásit, vytvořte si na developer.spotify.com vlastní aplikaci s adresou přesměrování %1 a zadejte sem její ID klienta.</translation>
+    </message>
+    <message>
+        <source>Client ID (empty: built-in application)</source>
+        <translation>ID klienta (prázdné: vestavěná aplikace)</translation>
+    </message>
+    <message>
+        <source>Save and sign in</source>
+        <translation>Uložit a přihlásit se</translation>
+    </message>
+    <message>
+        <source>This is not a client ID: 32 letters and digits are expected.</source>
+        <translation>Toto není ID klienta: očekává se 32 písmen a číslic.</translation>
+    </message>
+</context>
+<context>
     <name>SpotifyController</name>
     <message>
         <source>Play Failed</source>

@@ -1372,6 +1372,29 @@
     </message>
 </context>
 <context>
+    <name>SpotifyApplicationSettings</name>
+    <message>
+        <source>Spotify application</source>
+        <translation>Spotify lietotne</translation>
+    </message>
+    <message>
+        <source>Spotify limits the built-in application to a few accounts. If you cannot sign in, create an application of your own on developer.spotify.com with the redirect address %1, then enter its client ID here.</source>
+        <translation>Spotify ierobežo iebūvēto lietotni līdz dažiem kontiem. Ja nevarat pierakstīties, izveidojiet savu lietotni vietnē developer.spotify.com ar pāradresācijas adresi %1 un ievadiet šeit tās klienta ID.</translation>
+    </message>
+    <message>
+        <source>Client ID (empty: built-in application)</source>
+        <translation>Klienta ID (tukšs: iebūvētā lietotne)</translation>
+    </message>
+    <message>
+        <source>Save and sign in</source>
+        <translation>Saglabāt un pierakstīties</translation>
+    </message>
+    <message>
+        <source>This is not a client ID: 32 letters and digits are expected.</source>
+        <translation>Tas nav klienta ID: jābūt 32 burtiem un cipariem.</translation>
+    </message>
+</context>
+<context>
     <name>SpotifyController</name>
     <message>
         <source>Play Failed</source>

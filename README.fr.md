@@ -17,7 +17,7 @@ Librespot n'est pas utilisé : Spotify refuse depuis 2025-2026 les clés de déc
 
 - Il faut un compte **Spotify Premium** (Soloist et l'API de lecture l'exigent).
 - **Soloist n'est pas fourni.** C'est un logiciel propriétaire, à télécharger chez Spotify. Chaque version cesse de fonctionner 90 jours après sa compilation.
-- **L'identifiant d'application Spotify intégré à Robstify est celui hérité de Hutspot. Il appartient à l'auteur d'origine de Hutspot et il est limité à cinq utilisateurs.** Une personne hors de cette liste ne pourra très probablement pas se connecter. Le code, le service de la voiture et l'interface D-Bus restent lisibles et vérifiables sans connexion : voir [Intégration à Sailplay](#intégration-à-sailplay-écran-de-la-voiture).
+- **L'identifiant d'application Spotify intégré à Robstify est celui hérité de Hutspot. Il appartient à l'auteur d'origine de Hutspot et il est limité à cinq utilisateurs.** Une personne hors de cette liste ne peut pas se connecter avec lui. Depuis la 2.2.0, Réglages → « Application Spotify » accepte l'identifiant client de votre propre application : créez-en une sur le [tableau de bord développeur de Spotify](https://developer.spotify.com/dashboard) (Web API, adresse de redirection `http://127.0.0.1:8888/`, barre finale comprise), copiez son identifiant client (jamais le secret), saisissez-le et choisissez « Enregistrer et se connecter ». C'est Spotify qui décide qui peut créer une telle application.
 - Tout a été construit et essayé sur un seul appareil : un Jolla Phone (aarch64) sous Sailfish OS 5. Le paquet armv7hl est construit mais n'a pas été essayé.
 
 ## Contenu du dépôt
@@ -57,10 +57,10 @@ Si Spotify cesse un jour de jouer, retéléchargez d'abord Soloist (limite de 90
 
 Avec [Harpoon](https://github.com/JuhaniLehtimaeki/Harpoon), scannez ce code (ou ajoutez `https://github.com/solboki/robstify`) pour installer le paquet et suivre ses mises à jour.
 
-Ou téléchargez `robstify-2.1.1-1.aarch64.rpm` depuis la page [Releases](https://github.com/solboki/robstify/releases), copiez-le sur le téléphone, puis dans un terminal :
+Ou téléchargez `robstify-2.2.0-1.aarch64.rpm` depuis la page [Releases](https://github.com/solboki/robstify/releases), copiez-le sur le téléphone, puis dans un terminal :
 
 ```
-devel-su pkcon install-local robstify-2.1.1-1.aarch64.rpm
+devel-su pkcon install-local robstify-2.2.0-1.aarch64.rpm
 ```
 
 Le paquet contient l'application, ses traductions, le service « Parcourir » de l'écran de la voiture avec ses fichiers d'activation D-Bus, et les scripts Soloist utilisés par la page Réglages (`/usr/share/robstify/scripts/`). Le bac à sable SailJail est désactivé, sinon la connexion serait redemandée à chaque lancement.
@@ -106,7 +106,7 @@ La même opération est possible au terminal ; la clé est demandée sans être 
 
 Changer ou révoquer la clé annule la session : il faut alors appairer de nouveau.
 
-Enfin, connectez-vous au compte Spotify dans Robstify lui-même (voir la limite de cinq utilisateurs plus haut) et choisissez « JollaPhone » dans sa page Appareils.
+Enfin, connectez-vous au compte Spotify dans Robstify lui-même (avec votre propre identifiant client si vous n'êtes pas sur la liste de l'application intégrée, voir plus haut) et choisissez « JollaPhone » dans sa page Appareils.
 
 ### 6. Relance automatique après un changement de réseau (`soloist-netwatch`)
 
@@ -188,6 +188,7 @@ Le service peut aussi être essayé sans voiture ni compte Spotify : une applica
 | 2.0.0 | Première version sous le nom Robstify, comme projet à part entière. Un seul paquet RPM (application, service de la voiture, fichiers D-Bus, scripts Soloist) construit par GitHub Actions et publié dans les Releases, installable avec Harpoon. Nouveaux noms partout : programme `robstify`, réglages sous `/robstify/`, noms D-Bus `org.solboki.robstify` et `org.solboki.Robstify`. La session et les réglages du fork de Hutspot sont repris au premier lancement. Mêmes fonctions que le fork 0.16.0 |
 | 2.1.0 | Interface et textes de l'écran de la voiture en 46 langues. Le français, ainsi que les textes anciens de l'allemand, du finnois, de l'italien, du suédois et du chinois traditionnel, viennent de traducteurs humains ; tout le reste est de la traduction automatique non relue : les corrections sont bienvenues dans `translations/*.ts` (voir `tools/translations.py`) |
 | 2.1.1 | Écran de la voiture : les pages Albums, Playlists, Podcasts, Livres audio et Récents de Parcourir étaient vides depuis la 2.1.0. |
+| 2.2.0 | Réglages : connexion avec votre propre application Spotify (identifiant client, connexion PKCE sans secret), pour les comptes que l'application intégrée n'accepte pas. |
 
 ### Avant la 2.0.0 : le fork de Hutspot
 
@@ -235,7 +236,7 @@ Ces versions étaient livrées sous forme de fichiers à copier par-dessus le pa
 - **Données mobiles.** La découverte locale (mDNS) y est impossible : Spotify ne liste alors plus JollaPhone parmi les appareils, bien qu'il accepte toujours les commandes envoyées à son identifiant. Robstify rajoute lui-même dans la liste l'appareil choisi en dernier. Si cet appareil est un autre que le téléphone, il reste affiché même éteint.
 - **Parties fermées de l'API Spotify.** Spotify a fermé aux applications en mode développeur les nouveautés éditoriales, les catégories, les recommandations, la radio et le contenu des playlists dont on n'est pas propriétaire. La page « À la une » est reconstruite à partir de ce qui reste ouvert.
 - **Langues.** L'anglais britannique est la langue source. Seul le français est entièrement écrit par un humain ; les 45 autres langues sont pour l'essentiel des traductions automatiques que personne n'a relues.
-- **Identifiant d'application.** Celui qui est intégré à Robstify est hérité de Hutspot et appartient à l'auteur d'origine de Hutspot, limité à cinq utilisateurs : en l'état, le paquet ne convient pas à une large diffusion.
+- **Identifiant d'application.** Celui qui est intégré à Robstify est hérité de Hutspot et appartient à l'auteur d'origine de Hutspot, limité à cinq utilisateurs. Les autres ont besoin de leur propre application Spotify (Réglages → « Application Spotify », depuis la 2.2.0) ; cette connexion utilise PKCE et n'a pas encore été essayée sur un vrai compte.
 
 ## Licences et crédits
 

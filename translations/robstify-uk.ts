@@ -1372,6 +1372,29 @@
     </message>
 </context>
 <context>
+    <name>SpotifyApplicationSettings</name>
+    <message>
+        <source>Spotify application</source>
+        <translation>Застосунок Spotify</translation>
+    </message>
+    <message>
+        <source>Spotify limits the built-in application to a few accounts. If you cannot sign in, create an application of your own on developer.spotify.com with the redirect address %1, then enter its client ID here.</source>
+        <translation>Spotify обмежує вбудований застосунок кількома обліковими записами. Якщо не вдається ввійти, створіть власний застосунок на developer.spotify.com з адресою перенаправлення %1 і введіть тут його ідентифікатор клієнта.</translation>
+    </message>
+    <message>
+        <source>Client ID (empty: built-in application)</source>
+        <translation>Ідентифікатор клієнта (порожньо: вбудований застосунок)</translation>
+    </message>
+    <message>
+        <source>Save and sign in</source>
+        <translation>Зберегти й увійти</translation>
+    </message>
+    <message>
+        <source>This is not a client ID: 32 letters and digits are expected.</source>
+        <translation>Це не ідентифікатор клієнта: очікуються 32 літери та цифри.</translation>
+    </message>
+</context>
+<context>
     <name>SpotifyController</name>
     <message>
         <source>Play Failed</source>

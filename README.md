@@ -17,7 +17,7 @@ Librespot is not used: since 2025-2026 Spotify refuses decryption keys to recent
 
 - A **Spotify Premium** account is required (Soloist and the playback API need it).
 - **Soloist is not included.** It is proprietary and must be downloaded from Spotify. Each build stops working 90 days after it was compiled.
-- **The Spotify application ID built into Robstify is the one inherited from Hutspot. It belongs to Hutspot's original author and is limited to five users.** Someone outside that list can most likely not log in. The code, the car service and the D-Bus interface can still be read and reviewed without logging in; see [Sailplay integration](#sailplay-integration-car-screen).
+- **The Spotify application ID built into Robstify is the one inherited from Hutspot. It belongs to Hutspot's original author and is limited to five users.** Someone outside that list cannot log in with it. Since 2.2.0, Settings → "Spotify application" takes the client ID of an application of your own: create one on the [Spotify developer dashboard](https://developer.spotify.com/dashboard) (Web API, redirect address `http://127.0.0.1:8888/`, final slash included), copy its client ID (never the secret), enter it and choose "Save and sign in". Spotify decides who may create such an application.
 - Everything was built and tested on one device: a Jolla Phone (aarch64) with Sailfish OS 5. The armv7hl package is built but untested.
 
 ## What is in this repository
@@ -57,10 +57,10 @@ If Spotify stops playing one day, download Soloist again first (90-day limit).
 
 With [Harpoon](https://github.com/JuhaniLehtimaeki/Harpoon), scan this code (or add `https://github.com/solboki/robstify`) to install the package and follow its updates.
 
-Or download `robstify-2.1.1-1.aarch64.rpm` from the [Releases](https://github.com/solboki/robstify/releases) page, copy it to the phone, then in a terminal:
+Or download `robstify-2.2.0-1.aarch64.rpm` from the [Releases](https://github.com/solboki/robstify/releases) page, copy it to the phone, then in a terminal:
 
 ```
-devel-su pkcon install-local robstify-2.1.1-1.aarch64.rpm
+devel-su pkcon install-local robstify-2.2.0-1.aarch64.rpm
 ```
 
 The package contains the application, its translations, the "Browse" service for the car screen with its D-Bus activation files, and the Soloist scripts used by the Settings page (`/usr/share/robstify/scripts/`). The SailJail sandbox is disabled, otherwise the login would be asked again at every start.
@@ -106,7 +106,7 @@ Terminal equivalent: `/usr/share/robstify/scripts/soloist-pair.sh`. To check the
 
 Changing or revoking the key cancels the session: pair again afterwards.
 
-Finally, log in to the Spotify account in Robstify itself (see the five-user limit above) and choose "JollaPhone" on its Devices page.
+Finally, log in to the Spotify account in Robstify itself (with your own client ID if you are not on the built-in application's list, see above) and choose "JollaPhone" on its Devices page.
 
 ### 6. Automatic restart after a network change (`soloist-netwatch`)
 
@@ -188,6 +188,7 @@ The service can also be exercised without a car and without a Spotify account: a
 | 2.0.0 | First version under the name Robstify, as a project of its own. One RPM package (application, car service, D-Bus files, Soloist scripts) built by GitHub Actions and published in the Releases, installable with Harpoon. New names everywhere: program `robstify`, settings under `/robstify/`, D-Bus names `org.solboki.robstify` and `org.solboki.Robstify`. The session and the settings of the Hutspot fork are taken over on the first start. Same features as the fork 0.16.0 |
 | 2.1.0 | Interface and car screen texts in 46 languages. French, and the older texts of German, Finnish, Italian, Swedish and Traditional Chinese, come from human translators; everything else is machine translation, not proofread: corrections are welcome in `translations/*.ts` (see `tools/translations.py`) |
 | 2.1.1 | Car screen: the Albums, Playlists, Podcasts, Audiobooks and Recent pages of Browse were empty since 2.1.0. |
+| 2.2.0 | Settings: sign in with a Spotify application of your own (client ID, PKCE login without a secret), for accounts the built-in application does not accept. |
 
 ### Before 2.0.0: the Hutspot fork
 
@@ -235,7 +236,7 @@ These versions were delivered as files to copy over the Hutspot package from Chu
 - **Mobile data.** Local discovery (mDNS) is impossible there: Spotify then no longer lists JollaPhone among the devices, although it still accepts commands sent to its identifier. Robstify adds the last chosen device to the list itself. If that device is not the phone, it stays listed even when switched off.
 - **Closed parts of the Spotify API.** For applications in developer mode Spotify has closed editorial new releases, categories, recommendations, radio, and the content of playlists one does not own. The "Featured" page is rebuilt from what remains open.
 - **Languages.** British English is the source language. Only French is fully written by a human; the 45 other languages are mostly machine translations that nobody proofread.
-- **Application ID.** The one built into Robstify is inherited from Hutspot and belongs to Hutspot's original author, limited to five users: as it stands, the package is not suitable for wide distribution.
+- **Application ID.** The one built into Robstify is inherited from Hutspot and belongs to Hutspot's original author, limited to five users. Everyone else needs a Spotify application of their own (Settings → "Spotify application", since 2.2.0); that login uses PKCE and has not been tried on a real account yet.
 
 ## Licences and credits
 

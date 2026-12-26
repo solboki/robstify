@@ -1372,6 +1372,29 @@
     </message>
 </context>
 <context>
+    <name>SpotifyApplicationSettings</name>
+    <message>
+        <source>Spotify application</source>
+        <translation>Spotify 애플리케이션</translation>
+    </message>
+    <message>
+        <source>Spotify limits the built-in application to a few accounts. If you cannot sign in, create an application of your own on developer.spotify.com with the redirect address %1, then enter its client ID here.</source>
+        <translation>Spotify는 내장 애플리케이션을 몇 개의 계정으로 제한합니다. 로그인할 수 없으면 developer.spotify.com에서 리디렉션 주소 %1(으)로 직접 애플리케이션을 만든 다음 그 클라이언트 ID를 여기에 입력하세요.</translation>
+    </message>
+    <message>
+        <source>Client ID (empty: built-in application)</source>
+        <translation>클라이언트 ID(비움: 내장 애플리케이션)</translation>
+    </message>
+    <message>
+        <source>Save and sign in</source>
+        <translation>저장하고 로그인</translation>
+    </message>
+    <message>
+        <source>This is not a client ID: 32 letters and digits are expected.</source>
+        <translation>클라이언트 ID가 아닙니다: 영문자와 숫자 32자가 필요합니다.</translation>
+    </message>
+</context>
+<context>
     <name>SpotifyController</name>
     <message>
         <source>Play Failed</source>

@@ -1372,6 +1372,29 @@
     </message>
 </context>
 <context>
+    <name>SpotifyApplicationSettings</name>
+    <message>
+        <source>Spotify application</source>
+        <translation>Spotify ایپلیکیشن</translation>
+    </message>
+    <message>
+        <source>Spotify limits the built-in application to a few accounts. If you cannot sign in, create an application of your own on developer.spotify.com with the redirect address %1, then enter its client ID here.</source>
+        <translation>Spotify بلٹ اِن ایپلیکیشن کو چند اکاؤنٹس تک محدود رکھتا ہے۔ اگر آپ سائن اِن نہیں کر پا رہے تو developer.spotify.com پر ری ڈائریکٹ پتے %1 کے ساتھ اپنی ایپلیکیشن بنائیں اور اس کی کلائنٹ آئی ڈی یہاں درج کریں۔</translation>
+    </message>
+    <message>
+        <source>Client ID (empty: built-in application)</source>
+        <translation>کلائنٹ آئی ڈی (خالی: بلٹ اِن ایپلیکیشن)</translation>
+    </message>
+    <message>
+        <source>Save and sign in</source>
+        <translation>محفوظ کریں اور سائن اِن کریں</translation>
+    </message>
+    <message>
+        <source>This is not a client ID: 32 letters and digits are expected.</source>
+        <translation>یہ کلائنٹ آئی ڈی نہیں ہے: 32 حروف اور ہندسے درکار ہیں۔</translation>
+    </message>
+</context>
+<context>
     <name>SpotifyController</name>
     <message>
         <source>Play Failed</source>

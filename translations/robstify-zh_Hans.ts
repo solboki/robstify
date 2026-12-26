@@ -1372,6 +1372,29 @@
     </message>
 </context>
 <context>
+    <name>SpotifyApplicationSettings</name>
+    <message>
+        <source>Spotify application</source>
+        <translation>Spotify 应用</translation>
+    </message>
+    <message>
+        <source>Spotify limits the built-in application to a few accounts. If you cannot sign in, create an application of your own on developer.spotify.com with the redirect address %1, then enter its client ID here.</source>
+        <translation>Spotify 将内置应用限制为少数账户使用。如果无法登录，请在 developer.spotify.com 上使用重定向地址 %1 创建您自己的应用，然后在此输入其客户端 ID。</translation>
+    </message>
+    <message>
+        <source>Client ID (empty: built-in application)</source>
+        <translation>客户端 ID（留空：内置应用）</translation>
+    </message>
+    <message>
+        <source>Save and sign in</source>
+        <translation>保存并登录</translation>
+    </message>
+    <message>
+        <source>This is not a client ID: 32 letters and digits are expected.</source>
+        <translation>这不是客户端 ID：应为 32 个字母和数字。</translation>
+    </message>
+</context>
+<context>
     <name>SpotifyController</name>
     <message>
         <source>Play Failed</source>
